@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roulette Betting Strategies Explained (Honest Math) | MzansiSpins</title>
+<meta name="description" content="Martingale, Fibonacci and D'Alembert roulette strategies explained with worked examples, plus the honest math on why none of them beat the house edge long-run.">
+<link rel="canonical" href="https://mzansispins.com/guides/roulette-betting-strategies-explained/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Roulette Betting Strategies Explained (Honest Math)">
+<meta property="og:description" content="Martingale, Fibonacci and D'Alembert explained with examples and the honest math on the house edge.">
+<meta property="og:locale" content="en_ZA">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="site-nav__inner">
+    <a href="/" class="logo"><span class="logo__mark"></span>Mzansi<span class="dim">Spins</span></a>
+    <ul class="nav-links">
+      <li><a href="/#compare">Compare Casinos</a></li>
+      <li class="nav-dropdown">
+        <div class="nav-dropdown__row">
+          <a href="/casinos/">Casinos</a>
+          <button class="nav-dropdown__caret" type="button" aria-expanded="false" aria-label="Toggle casinos menu">▾</button>
+        </div>
+        <div class="nav-dropdown__panel nav-dropdown__panel--compact">
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Rankings</p>
+            <a href="/casinos/best-online-casinos-south-africa/">Best Online Casinos</a>
+            <a href="/casinos/new-online-casinos-south-africa/">New Online Casinos</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Trust &amp; Safety</p>
+            <a href="/casinos/legit-online-casinos-south-africa/">Legit Casinos</a>
+            <a href="/casinos/real-money-casinos-south-africa/">Real Money Casinos</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Games &amp; Apps</p>
+            <a href="/casinos/mobile-casino-apps-south-africa/">Mobile Casino Apps</a>
+            <a href="/casinos/aviator-game-south-africa/">Aviator Game</a>
+            <a href="/casinos/slots-online-south-africa/">Online Slots</a>
+            <a href="/casinos/live-dealer-casinos-south-africa/">Live Dealer Casinos</a>
+          </div>
+          <div class="nav-dropdown__col--all">
+            <a href="/casinos/" class="nav-dropdown__all">View all casino guides →</a>
+          </div>
+        </div>
+      </li>
+      <li class="nav-dropdown">
+        <div class="nav-dropdown__row">
+          <a href="/payment-methods/">Payment Methods</a>
+          <button class="nav-dropdown__caret" type="button" aria-expanded="false" aria-label="Toggle payment methods menu">▾</button>
+        </div>
+        <div class="nav-dropdown__panel">
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Instant EFT</p>
+            <a href="/payment-methods/ozow/">Ozow</a>
+            <a href="/payment-methods/payfast/">Payfast</a>
+            <a href="/payment-methods/eftsecure/">EFTsecure</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Vouchers &amp; Cash</p>
+            <a href="/payment-methods/1voucher/">1Voucher</a>
+            <a href="/payment-methods/ott-voucher/">OTT Voucher</a>
+            <a href="/payment-methods/bluvoucher/">BluVoucher</a>
+            <a href="/payment-methods/easypay/">EasyPay</a>
+            <a href="/payment-methods/kazang/">Kazang</a>
+            <a href="/payment-methods/atm-cash-deposit/">ATM Cash Deposit</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">E-Wallets &amp; Apps</p>
+            <a href="/payment-methods/capitec-pay/">Capitec Pay</a>
+            <a href="/payment-methods/zapper-snapscan/">Zapper &amp; SnapScan</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Crypto</p>
+            <a href="/payment-methods/crypto/">Bitcoin, USDT &amp; ETH</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Cards</p>
+            <a href="/payment-methods/visa-mastercard/">Visa &amp; Mastercard</a>
+          </div>
+          <div class="nav-dropdown__col--all">
+            <a href="/payment-methods/" class="nav-dropdown__all">View all payment guides →</a>
+          </div>
+        </div>
+      </li>
+      <li class="nav-dropdown">
+        <div class="nav-dropdown__row">
+          <a href="/bonuses/">Bonuses</a>
+          <button class="nav-dropdown__caret" type="button" aria-expanded="false" aria-label="Toggle bonuses menu">▾</button>
+        </div>
+        <div class="nav-dropdown__panel nav-dropdown__panel--compact">
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Deposit Bonuses</p>
+            <a href="/bonuses/welcome-bonuses/">Welcome Bonuses</a>
+            <a href="/bonuses/deposit-match-bonuses/">Deposit Match</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">No Deposit</p>
+            <a href="/bonuses/no-deposit-bonuses/">No Deposit Bonuses</a>
+            <a href="/bonuses/free-spins/">Free Spins</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Ongoing</p>
+            <a href="/bonuses/cashback-bonuses/">Cashback</a>
+            <a href="/bonuses/vip-loyalty-programs/">VIP &amp; Loyalty</a>
+          </div>
+          <div class="nav-dropdown__col--all">
+            <a href="/bonuses/" class="nav-dropdown__all">View all bonus guides →</a>
+          </div>
+        </div>
+      </li>
+      <li><a href="/guides/">Guides</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </div>
+</nav>
+
+<header class="rhero">
+  <div class="wrap">
+    <p class="eyebrow">Guide · Updated July 2026</p>
+    <h1>Roulette Betting Strategies Explained: Honest Math</h1>
+    <p class="rhero__meta">Martingale, Fibonacci and D'Alembert are the three roulette betting systems South African players ask about most. Each one is explained here with a worked example — alongside the honest mathematics on why none of them change the house edge or beat it over the long run.</p>
+    <div class="rhero__stats">
+      <div class="stat"><div class="stat__label">European roulette edge</div><div class="stat__val">2.70%</div></div>
+      <div class="stat"><div class="stat__label">American roulette edge</div><div class="stat__val">5.26%</div></div>
+      <div class="stat"><div class="stat__label">Systems covered</div><div class="stat__val">3</div></div>
+      <div class="stat"><div class="stat__label">Long-run edge change</div><div class="stat__val">None</div></div>
+    </div>
+  </div>
+</header>
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <h2>Why betting systems exist — and what they actually change</h2>
+    <p>Roulette betting systems have circulated for well over a century, and they persist because they genuinely do change something real about how a session feels — they just don't change the one thing that determines your long-run result. Every betting system in this guide adjusts your stake size based on previous outcomes, which reshapes the shape and timing of your wins and losses without touching the underlying probability of the wheel itself. That's a subtle but crucial distinction: the wheel has no memory, each spin is a fully independent event, and no sequence of stake adjustments can turn a game with a built-in house edge into a game without one.</p>
+    <p>Understanding why requires understanding what the house edge actually is. On a European roulette wheel, a straight-up bet on a single number pays 35 to 1, but the wheel has 37 pockets (numbers 1–36 plus a single zero), giving the house a 2.70% edge on every bet regardless of which number or combination you back. American wheels, with an additional double-zero pocket, push that edge to 5.26% — nearly double. This edge is baked into the payout table itself, not into any pattern of results, which is precisely why staking systems can't outmanoeuvre it. For the full mechanics of how that edge is calculated across different games, see our <a href="/guides/understanding-casino-house-edge/">house edge guide</a>, and for the underlying randomness that makes each spin independent, our <a href="/guides/how-random-number-generators-work/">RNG explainer</a>.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">System one</p>
+      <h2>Martingale: double after every loss</h2>
+      <p>The oldest and most recognisable roulette system, built entirely around even-money outside bets like red/black, odd/even, or high/low.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="step__num">1</span><div><h4>Start with a base unit</h4><p>Choose a small starting stake — say R10 — and place it on an even-money bet such as red.</p></div></div>
+      <div class="step"><span class="step__num">2</span><div><h4>Double your stake after every loss</h4><p>If red loses, your next bet becomes R20, then R40, then R80, and so on, still on the same even-money bet.</p></div></div>
+      <div class="step"><span class="step__num">3</span><div><h4>Return to your base unit after any win</h4><p>The theory: a single win at any point recovers all previous losses in the sequence plus one base unit of profit, since each doubled bet is sized to cover the entire losing streak so far.</p></div></div>
+      <div class="step"><span class="step__num">4</span><div><h4>See where this breaks down</h4><p>A run of just seven consecutive losses on an R10 base takes your required stake to R1,280 for the eighth bet alone — a completely realistic outcome given red/black loses roughly 51.35% of spins on a European wheel once you include the zero. Table maximums and personal bankrolls both cap this well before "guaranteed" recovery.</p></div></div>
+    </div>
+    <p class="text-muted small" style="margin-top:1.25rem;">Martingale doesn't reduce the house edge at all — it simply concentrates your risk into rare but severe losing streaks, trading many small losses for the occasional catastrophic one. The expected value of the system is mathematically identical to flat betting the same total amount.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">System two</p>
+      <h2>Fibonacci: stake by the sequence</h2>
+      <p>A gentler progression than Martingale, based on the Fibonacci number sequence (1, 1, 2, 3, 5, 8, 13, 21...), where each number is the sum of the two before it.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="step__num">1</span><div><h4>Set your base unit and start at the beginning of the sequence</h4><p>With a R10 base unit, your first two bets are both R10 (1 × R10, 1 × R10), matching the first two numbers in the sequence.</p></div></div>
+      <div class="step"><span class="step__num">2</span><div><h4>Move one step forward in the sequence after every loss</h4><p>A loss moves you to the next Fibonacci number: R10, R10, R20, R30, R50, R80, R130 — increasing, but far less steeply than Martingale's doubling.</p></div></div>
+      <div class="step"><span class="step__num">3</span><div><h4>Move two steps back in the sequence after a win</h4><p>Rather than resetting all the way to the base unit like Martingale, a win in Fibonacci only moves you back two positions in the sequence, meaning full recovery from a losing streak takes several wins, not just one.</p></div></div>
+      <div class="step"><span class="step__num">4</span><div><h4>Understand the trade-off</h4><p>Fibonacci's slower climb means smaller losses on a bad run compared to Martingale, but it also means a single win doesn't fully erase the streak — you need a genuine run of wins to get back to even, which is exactly as unpredictable as the run of losses that got you there.</p></div></div>
+    </div>
+    <p class="text-muted small" style="margin-top:1.25rem;">Because Fibonacci still ties bet size to previous outcomes on a wheel with no memory, its long-run expected value sits at exactly the same house edge as flat betting — 2.70% on European wheels, 5.26% on American.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">System three</p>
+      <h2>D'Alembert: the gentlest progression</h2>
+      <p>Named after the 18th-century mathematician, D'Alembert increases and decreases stakes by a single flat unit rather than doubling or following a sequence.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="step__num">1</span><div><h4>Choose a base unit</h4><p>Start with a fixed unit — for example R10 — on an even-money outside bet.</p></div></div>
+      <div class="step"><span class="step__num">2</span><div><h4>Add one unit after a loss</h4><p>A loss increases your next stake by exactly one unit: R10 becomes R20, R20 becomes R30, and so on — a linear rather than exponential climb.</p></div></div>
+      <div class="step"><span class="step__num">3</span><div><h4>Subtract one unit after a win</h4><p>A win decreases your next stake by one unit, so the system gently rises during a bad run and gently falls during a good one, staying much closer to your base stake than either Martingale or Fibonacci.</p></div></div>
+      <div class="step"><span class="step__num">4</span><div><h4>Recognise its actual purpose</h4><p>D'Alembert is built around the mistaken assumption that wins and losses should "balance out" over a session, evening toward roughly equal reds and blacks. On a wheel with no memory, that assumption doesn't hold — outcomes stay independent no matter how long a streak has run.</p></div></div>
+    </div>
+    <p class="text-muted small" style="margin-top:1.25rem;">D'Alembert produces the smoothest bankroll swings of the three systems here, which makes it feel the safest — but "feels safest" and "changes the math" are two very different claims, and only the first one is true.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">The honest math</p>
+      <h2>Why no progression beats the house edge</h2>
+    </div>
+    <div class="bank-table__wrap">
+      <table class="bank-table">
+        <thead><tr><th>System</th><th>Bankroll swing risk</th><th>Long-run house edge</th><th>Table-limit exposure</th></tr></thead>
+        <tbody>
+          <tr><td>Flat betting</td><td>Lowest, most predictable</td><td>2.70% (European) / 5.26% (American)</td><td>None — stake never changes</td></tr>
+          <tr><td>Martingale</td><td>Severe — exponential growth on losing streaks</td><td>2.70% / 5.26% — unchanged</td><td>High — can hit table max within 7–8 losses</td></tr>
+          <tr><td>Fibonacci</td><td>Moderate — slower growth than Martingale</td><td>2.70% / 5.26% — unchanged</td><td>Moderate — grows more slowly but still climbs</td></tr>
+          <tr><td>D'Alembert</td><td>Low — linear, gentle swings</td><td>2.70% / 5.26% — unchanged</td><td>Low — smallest stake growth of the three</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="text-muted small" style="margin-top:1rem;">Every system in this table produces the identical long-run expected loss for a given total amount wagered, because each individual spin remains an independent, fixed-probability event no matter what you bet on it. What changes between systems is not your expected outcome but the shape of your bankroll's path to get there — some paths are smoother, some are lumpier, and Martingale in particular trades a low chance of a very large loss for a high chance of many small wins, right up until the streak that breaks it.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="pro-tip">
+      <p class="pro-tip__label">Mzansi Pro-Tip</p>
+      <p>If you enjoy the structure a betting system provides — and there's nothing wrong with that, many players find a system makes decisions feel less arbitrary — use it purely as a bankroll management tool, not as an edge-beating strategy. Pick a system that matches how much bankroll volatility you're comfortable with (D'Alembert for gentle swings, Martingale only with a strict, pre-set stake cap you'll actually honour), and pair it with the session stop-losses covered in our <a href="/guides/bankroll-management-tips/">bankroll management guide</a>. The system organises your betting; the stop-loss protects you from the system itself.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="pc-grid">
+      <div class="pc-box pc-box--pro">
+        <h3>What these systems genuinely offer</h3>
+        <ul>
+          <li>A structured, rules-based way to decide stake size instead of guessing</li>
+          <li>Smoother short-term bankroll behaviour, particularly with Fibonacci and D'Alembert</li>
+          <li>A way to make disciplined, pre-decided bets rather than emotional ones in the moment</li>
+          <li>Useful, low-stakes practice for staking discipline in demo mode before real-money play</li>
+        </ul>
+      </div>
+      <div class="pc-box pc-box--con">
+        <h3>What they cannot do</h3>
+        <ul>
+          <li>Change the house edge on any individual spin — it stays fixed at 2.70% or 5.26%</li>
+          <li>Guarantee recovery from a losing streak within any set number of spins</li>
+          <li>Protect you from table maximum limits, which cap Martingale's doubling in practice</li>
+          <li>Account for the fact that each spin is fully independent of every previous spin</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <h2>Playing roulette online in South Africa</h2>
+    <p>Online roulette at licensed South African-facing operators runs on the same fixed-wheel mathematics as a physical table, whether you're playing an RNG-based virtual wheel or a live dealer stream. If you're new to the game itself rather than the betting systems around it, our <a href="/guides/how-to-play-roulette-online/">how to play roulette online guide</a> covers table layout, bet types and payouts from the ground up, and our <a href="/guides/european-vs-american-roulette/">European vs American roulette comparison</a> explains exactly why the extra double-zero pocket nearly doubles the house edge — always choose European or French wheels over American ones when the option exists, since it's a straightforward, free improvement in your odds regardless of which betting system you use.</p>
+    <p>For a faster-paced variant, our <a href="/guides/speed-roulette-explained/">speed roulette guide</a> covers the quicker-spin format increasingly common at SA operators, and our <a href="/guides/how-to-play-lightning-roulette/">Lightning Roulette guide</a> explains the random multiplier mechanic layered on top of standard European rules. All three operators we track — Pantherbet, 10bet and Hollywoodbets — offer RNG roulette variants, and Pantherbet and 10bet in particular carry strong live dealer libraries where you can watch the wheel spin in real time; see our <a href="/casinos/live-dealer-casinos-south-africa/">live dealer casinos guide</a> for a full comparison.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <h2>Setting a realistic roulette session budget</h2>
+    <p>Whichever betting system appeals to you, the practical takeaway from the math above is that your session budget matters far more than your staking pattern. Because none of these systems change your expected loss for a given amount wagered, the responsible approach is to decide your total roulette bankroll for the session first, choose a system that keeps your stake growth within that bankroll even during a realistic losing streak, and set a firm stop-loss that ends the session regardless of which stage of the progression you're at when it's hit.</p>
+    <p>A practical way to size this: if you're considering Martingale, work backwards from your maximum acceptable loss to figure out how many consecutive losses your bankroll can actually absorb before you'd need to walk away, then treat that number as your real stop-loss — not an abstract Rand figure. For a R500 session bankroll and a R10 base Martingale bet, you can absorb roughly five consecutive losses (R10, R20, R40, R80, R160 = R310) before the sixth bet of R320 would breach your bankroll outright — meaning a run of six losses, which happens more often than intuition suggests, ends your session involuntarily. Our <a href="/guides/bankroll-management-tips/">bankroll management guide</a> covers stake sizing and stop-loss discipline in more depth, and applies equally whether you're playing roulette, blackjack or slots.</p>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Before you bet</p>
+      <h2>Frequently asked questions</h2>
+    </div>
+    <div class="faq">
+      <details class="faq-item">
+        <summary class="faq-item__q">Does the Martingale system work on roulette?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">Martingale doesn't change the house edge and doesn't guarantee profit. It trades frequent small wins for a small chance of a severe loss during a long losing streak, and table maximums cap how far the doubling can realistically go.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Which roulette strategy has the smallest bankroll risk?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">D'Alembert produces the gentlest bankroll swings of the three systems covered here because it adjusts stakes by a single flat unit rather than doubling or following an accelerating sequence. It still doesn't change the underlying house edge.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Can any betting system beat the house edge in roulette?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">No. Every spin on a roulette wheel is an independent event with a fixed probability, so no pattern of stake adjustments based on past results can change your long-run expected outcome. The house edge stays at 2.70% on European wheels and 5.26% on American wheels regardless of staking system.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Why is European roulette better than American roulette?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">European wheels have a single zero pocket, giving a 2.70% house edge. American wheels add a second, double-zero pocket, nearly doubling the edge to 5.26%. Always choose European or French wheels when the option is available.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">What is the Fibonacci roulette system?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">Fibonacci ties your stake to the Fibonacci number sequence, moving one step forward after a loss and two steps back after a win. It rises more slowly than Martingale but requires several wins, not just one, to fully recover a losing streak.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Is it worth using a betting system at all?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">A system can add useful structure and discipline to your staking, which some players find genuinely helps them avoid emotional bets. Just use it as a bankroll management tool, not an edge-beating strategy, and pair it with a firm stop-loss.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">How many consecutive losses are realistic in roulette?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">More common than most players expect. On an even-money bet with roughly a 48.6% win probability on a European wheel, streaks of six, seven or more consecutive losses occur regularly over enough sessions — which is exactly what makes Martingale's exponential doubling so risky in practice.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Do these strategies work the same online as at a physical casino?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">Yes — the underlying probability of the wheel is identical whether you're playing an RNG-based online roulette game or a live dealer stream, since both use a properly randomised, memoryless wheel. See our <a href="/guides/how-random-number-generators-work/">RNG guide</a> for how online randomness is verified.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="rg-box">
+      <strong>18+</strong>
+      <span>Gambling can be addictive. Play responsibly and only with money you can afford to lose. Free, confidential support is available from the <strong>National Responsible Gambling Programme</strong> — call <a href="tel:0800006008">0800 006 008</a>, 24/7. Read our full <a href="/responsible-gambling/">responsible gambling guide</a>.</span>
+    </div>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>MzansiSpins</h4>
+        <p class="text-muted small" style="max-width:32ch;">Independent casino comparisons and player education for South Africa.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Reviews</h4>
+        <a href="/reviews/pantherbet/">Pantherbet</a>
+        <a href="/reviews/10bet/">10bet</a>
+        <a href="/reviews/hollywoodbets/">Hollywoodbets</a>
+      </div>
+      <div class="footer-col">
+        <h4>Guides</h4>
+        <a href="/guides/">All Guides</a>
+        <a href="/#compare">Compare casinos</a>
+        <a href="/payment-methods/">Payment methods</a>
+        <a href="/bonuses/">Bonuses</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="/about/">About Us</a>
+        <a href="/how-we-rate-casinos/">How We Rate Casinos</a>
+        <a href="/editorial-guidelines/">Editorial Guidelines</a>
+        <a href="/contact/">Contact Us</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/terms-of-use/">Terms of Use</a>
+        <a href="/advertising-disclosure/">Advertising Disclosure</a>
+        <a href="/responsible-gambling/">Responsible Gambling</a>
+      </div>
+    </div>
+    <p class="disclosure">
+      Advertising disclosure: MzansiSpins is an independent affiliate site. We may earn a commission when you sign up through links on this page, at no extra cost to you. Read our full <a href="/advertising-disclosure/">advertising disclosure</a> and <a href="/how-we-rate-casinos/">rating methodology</a>. Bonus terms, minimum deposits and wagering requirements are set by each operator and can change; always confirm current terms on the operator's site before depositing. MzansiSpins does not accept players under the age of 18.
+    </p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Roulette Betting Strategies Explained: Honest Math",
+  "description": "Martingale, Fibonacci and D'Alembert roulette strategies explained with worked examples, plus the honest math on why none of them beat the house edge long-run.",
+  "author": { "@type": "Organization", "name": "MzansiSpins" },
+  "publisher": { "@type": "Organization", "name": "MzansiSpins" },
+  "datePublished": "2026-07-10",
+  "dateModified": "2026-07-10"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does the Martingale system work on roulette?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Martingale doesn't change the house edge and doesn't guarantee profit. It trades frequent small wins for a small chance of a severe loss during a long losing streak, and table maximums cap how far the doubling can realistically go." }
+    },
+    {
+      "@type": "Question",
+      "name": "Which roulette strategy has the smallest bankroll risk?",
+      "acceptedAnswer": { "@type": "Answer", "text": "D'Alembert produces the gentlest bankroll swings because it adjusts stakes by a single flat unit rather than doubling or following an accelerating sequence. It still doesn't change the underlying house edge." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can any betting system beat the house edge in roulette?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Every spin is an independent event with a fixed probability, so no pattern of stake adjustments can change your long-run expected outcome. The house edge stays at 2.70% on European wheels and 5.26% on American wheels regardless of staking system." }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is European roulette better than American roulette?",
+      "acceptedAnswer": { "@type": "Answer", "text": "European wheels have a single zero pocket, giving a 2.70% house edge. American wheels add a second, double-zero pocket, nearly doubling the edge to 5.26%." }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the Fibonacci roulette system?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Fibonacci ties your stake to the Fibonacci number sequence, moving one step forward after a loss and two steps back after a win. It rises more slowly than Martingale but requires several wins to fully recover a losing streak." }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it worth using a betting system at all?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A system can add useful structure and discipline to your staking. Use it as a bankroll management tool, not an edge-beating strategy, and pair it with a firm stop-loss." }
+    },
+    {
+      "@type": "Question",
+      "name": "How many consecutive losses are realistic in roulette?",
+      "acceptedAnswer": { "@type": "Answer", "text": "More common than most players expect. Streaks of six, seven or more consecutive losses on an even-money bet occur regularly over enough sessions, which is what makes Martingale's exponential doubling risky in practice." }
+    },
+    {
+      "@type": "Question",
+      "name": "Do these strategies work the same online as at a physical casino?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes — the underlying probability of the wheel is identical whether you're playing an RNG-based online roulette game or a live dealer stream, since both use a properly randomised, memoryless wheel." }
+    }
+  ]
+}
+</script>
+
+<script src="/assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What Makes a Slot Volatile? Full Technical Breakdown | MzansiSpins</title>
+<meta name="description" content="A technical look at how slot volatility is engineered: paytable design, hit frequency, symbol distribution and max win potential, explained for SA players.">
+<link rel="canonical" href="https://mzansispins.com/guides/what-makes-a-slot-volatile-full-breakdown/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What Makes a Slot Volatile? Full Breakdown">
+<meta property="og:description" content="The design choices behind a slot's volatility rating, broken down technically for players who want more than the basic definition.">
+<meta property="og:locale" content="en_ZA">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="site-nav__inner">
+    <a href="/" class="logo"><span class="logo__mark"></span>Mzansi<span class="dim">Spins</span></a>
+    <ul class="nav-links">
+      <li><a href="/#compare">Compare Casinos</a></li>
+      <li class="nav-dropdown">
+        <div class="nav-dropdown__row">
+          <a href="/casinos/">Casinos</a>
+          <button class="nav-dropdown__caret" type="button" aria-expanded="false" aria-label="Toggle casinos menu">▾</button>
+        </div>
+        <div class="nav-dropdown__panel nav-dropdown__panel--compact">
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Rankings</p>
+            <a href="/casinos/best-online-casinos-south-africa/">Best Online Casinos</a>
+            <a href="/casinos/new-online-casinos-south-africa/">New Online Casinos</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Trust &amp; Safety</p>
+            <a href="/casinos/legit-online-casinos-south-africa/">Legit Casinos</a>
+            <a href="/casinos/real-money-casinos-south-africa/">Real Money Casinos</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Games &amp; Apps</p>
+            <a href="/casinos/mobile-casino-apps-south-africa/">Mobile Casino Apps</a>
+            <a href="/casinos/aviator-game-south-africa/">Aviator Game</a>
+            <a href="/casinos/slots-online-south-africa/">Online Slots</a>
+            <a href="/casinos/live-dealer-casinos-south-africa/">Live Dealer Casinos</a>
+          </div>
+          <div class="nav-dropdown__col--all">
+            <a href="/casinos/" class="nav-dropdown__all">View all casino guides →</a>
+          </div>
+        </div>
+      </li>
+      <li class="nav-dropdown">
+        <div class="nav-dropdown__row">
+          <a href="/payment-methods/">Payment Methods</a>
+          <button class="nav-dropdown__caret" type="button" aria-expanded="false" aria-label="Toggle payment methods menu">▾</button>
+        </div>
+        <div class="nav-dropdown__panel">
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Instant EFT</p>
+            <a href="/payment-methods/ozow/">Ozow</a>
+            <a href="/payment-methods/payfast/">Payfast</a>
+            <a href="/payment-methods/eftsecure/">EFTsecure</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Vouchers &amp; Cash</p>
+            <a href="/payment-methods/1voucher/">1Voucher</a>
+            <a href="/payment-methods/ott-voucher/">OTT Voucher</a>
+            <a href="/payment-methods/bluvoucher/">BluVoucher</a>
+            <a href="/payment-methods/easypay/">EasyPay</a>
+            <a href="/payment-methods/kazang/">Kazang</a>
+            <a href="/payment-methods/atm-cash-deposit/">ATM Cash Deposit</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">E-Wallets &amp; Apps</p>
+            <a href="/payment-methods/capitec-pay/">Capitec Pay</a>
+            <a href="/payment-methods/zapper-snapscan/">Zapper &amp; SnapScan</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Crypto</p>
+            <a href="/payment-methods/crypto/">Bitcoin, USDT &amp; ETH</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Cards</p>
+            <a href="/payment-methods/visa-mastercard/">Visa &amp; Mastercard</a>
+          </div>
+          <div class="nav-dropdown__col--all">
+            <a href="/payment-methods/" class="nav-dropdown__all">View all payment guides →</a>
+          </div>
+        </div>
+      </li>
+      <li class="nav-dropdown">
+        <div class="nav-dropdown__row">
+          <a href="/bonuses/">Bonuses</a>
+          <button class="nav-dropdown__caret" type="button" aria-expanded="false" aria-label="Toggle bonuses menu">▾</button>
+        </div>
+        <div class="nav-dropdown__panel nav-dropdown__panel--compact">
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Deposit Bonuses</p>
+            <a href="/bonuses/welcome-bonuses/">Welcome Bonuses</a>
+            <a href="/bonuses/deposit-match-bonuses/">Deposit Match</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">No Deposit</p>
+            <a href="/bonuses/no-deposit-bonuses/">No Deposit Bonuses</a>
+            <a href="/bonuses/free-spins/">Free Spins</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Ongoing</p>
+            <a href="/bonuses/cashback-bonuses/">Cashback</a>
+            <a href="/bonuses/vip-loyalty-programs/">VIP &amp; Loyalty</a>
+          </div>
+          <div class="nav-dropdown__col--all">
+            <a href="/bonuses/" class="nav-dropdown__all">View all bonus guides →</a>
+          </div>
+        </div>
+      </li>
+      <li><a href="/guides/">Guides</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </div>
+</nav>
+
+<header class="rhero">
+  <div class="wrap">
+    <p class="eyebrow">Guide · Updated July 2026</p>
+    <h1>What Makes a Slot Volatile? A Full Technical Breakdown</h1>
+    <p class="rhero__meta">Volatility isn't a marketing label slapped on a slot at random — it's the direct result of specific design choices in the paytable, symbol distribution and bonus structure. Here's the technical breakdown of exactly what game designers tune to produce a "high volatility" rating.</p>
+    <div class="rhero__stats">
+      <div class="stat"><div class="stat__label">Core design levers</div><div class="stat__val">4 main factors</div></div>
+      <div class="stat"><div class="stat__label">Measured by</div><div class="stat__val">Simulation, not guesswork</div></div>
+      <div class="stat"><div class="stat__label">Level</div><div class="stat__val">Intermediate/technical</div></div>
+      <div class="stat"><div class="stat__label">Companion guide</div><div class="stat__val">What is slot volatility</div></div>
+    </div>
+  </div>
+</header>
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <h2>Beyond the basic definition</h2>
+    <p>If you've read our introductory <a href="/guides/what-is-slot-volatility/">what is slot volatility guide</a>, you already know the surface-level definition: volatility (sometimes called variance) describes how a slot pays out — low volatility means frequent, smaller wins, high volatility means rarer but larger wins, for a similar overall return over the long run. That's the right starting point, but it doesn't explain how a game designer actually produces that behaviour. Volatility isn't a single dial a studio turns up or down; it's an emergent property that falls out of several interlocking design decisions made during a slot's mathematical model, well before a single spin animation is built.</p>
+    <p>This guide goes one level deeper, walking through the four main levers — paytable design, hit frequency, symbol distribution, and maximum win potential — that combine to produce the volatility rating you see published or estimated for a given title. Understanding these mechanics doesn't give you an edge over the house edge itself, since the return to player is fixed regardless of how you understand the math behind it, but it does help you choose games that actually match your bankroll and play style rather than relying on a vague marketing label.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <h2>Lever one: paytable design</h2>
+    <p>A slot's paytable lists the payout multiplier for every possible winning symbol combination, and the shape of that paytable is the single biggest driver of volatility. In a low-volatility design, payouts are spread relatively evenly — a five-of-a-kind on a mid-tier symbol might pay 10x your bet, while the top symbol pays maybe 50x. In a high-volatility design, the gap between common wins and rare wins is stretched dramatically wider — smaller combinations might pay a modest 2-5x, while the top-tier combination or bonus feature can pay hundreds or even thousands of times the bet. This wide spread is precisely what produces the "long dry spells followed by a big spike" experience players associate with high-volatility titles.</p>
+    <p>Designers build this deliberately by assigning disproportionately large payout values to rare combinations while keeping common combinations modest, all while ensuring the weighted average across millions of simulated spins lands on the target RTP. Two slots can share an identical published RTP — say, 96% — while having completely different volatility profiles, purely because of how that 96% is distributed across the paytable's combinations. For how RTP itself is calculated and why it's a long-run average rather than a per-spin guarantee, see our <a href="/guides/what-is-rtp-in-slots/">what is RTP in slots guide</a>.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <h2>Lever two: hit frequency</h2>
+    <p>Hit frequency is the percentage of spins that produce any winning combination at all, regardless of size. A low-volatility slot might hit on 30-40% of spins, delivering frequent small wins that keep a session feeling active even if the net result trends toward break-even or a gradual loss. A high-volatility slot can hit on as few as 15-20% of spins, meaning the majority of spins return nothing at all, punctuated by occasional larger hits.</p>
+    <p>Hit frequency and paytable design work together, not independently — a designer can't simply set hit frequency to a chosen number without also adjusting payout sizes to keep RTP constant. Lowering hit frequency while holding average payout size constant would reduce RTP; to compensate and hold RTP steady, payout sizes for the remaining, rarer wins have to increase. This is why high-volatility slots almost always combine low hit frequency with high maximum win potential — the two move together mathematically, not by coincidence. Our guide on <a href="/guides/how-to-read-slot-hit-frequency/">how to read slot hit frequency</a> covers how to interpret this figure specifically where it's published.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <h2>Lever three: symbol distribution and reel weighting</h2>
+    <p>Behind every slot's visible reels sits a weighted table (sometimes literally called a "reel strip" in older mechanical-slot terminology, still used conceptually in modern RNG-driven titles) that determines how often each symbol actually appears in the random number generator's output, independent of how the symbols look on screen. High-value symbols are weighted to appear rarely; low-value and blank-adjacent positions are weighted to appear frequently. This weighting is what actually controls both hit frequency and the rarity of big-symbol combinations — the paytable defines what a combination is worth, but the weighting defines how often that combination can mathematically occur.</p>
+    <p>In high-volatility slots, the weighting gap between common and rare symbols tends to be wider than in low-volatility titles — the highest-paying symbol might be weighted many times rarer than the lowest-paying one, compounding the effect of the wide paytable spread described above. This is also where cluster pays and Megaways-style mechanics interact with volatility differently than fixed-payline slots, since a dynamic reel structure changes the probability landscape for symbol clusters forming. See our guides on <a href="/guides/cluster-pays-vs-payline-slots/">cluster pays vs payline slots</a> and <a href="/guides/megaways-slots-explained/">Megaways slots explained</a> for how those mechanics specifically interact with volatility.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <h2>Lever four: maximum win potential and bonus feature design</h2>
+    <p>The maximum possible win on a single spin — often advertised as "up to 5,000x your bet" or similar — is usually concentrated in a slot's bonus feature (free spins with multipliers, a bonus buy round, a cascading multiplier mechanic) rather than the base game. High-volatility titles typically place a large share of their total theoretical payout inside these features, meaning the base game alone might feel noticeably tighter than the advertised maximum win would suggest — because the base game's job, mathematically, is largely to fund the RTP that eventually pays out through the rarer bonus trigger.</p>
+    <p>This is a big part of why high-volatility slots feel different to play even when their headline RTP matches a low-volatility title. Titles like Gates of Olympus and Sweet Bonanza, for example, are widely recognised as high-volatility Pragmatic Play titles specifically because their bonus features carry outsized win potential relative to base-game hits — see our dedicated <a href="/guides/gates-of-olympus-guide/">Gates of Olympus guide</a> and <a href="/guides/sweet-bonanza-guide/">Sweet Bonanza guide</a> for how each title's specific mechanics express this. Bonus buy features, where available, essentially let a player pay directly to skip to the high-variance portion of the game — our <a href="/guides/bonus-buy-slots-explained/">bonus buy slots explained guide</a> covers the mechanics and cost math behind that specifically.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="pc-grid">
+      <div class="pc-box pc-box--pro">
+        <h3>Signals of a high-volatility design</h3>
+        <ul>
+          <li>Wide gap between typical small-win multipliers and the maximum win multiplier</li>
+          <li>Lower published or estimated hit frequency, often under 25%</li>
+          <li>Large share of total win potential concentrated in a bonus feature</li>
+          <li>Reel or grid weighting skewed heavily toward low-value symbols</li>
+        </ul>
+      </div>
+      <div class="pc-box pc-box--con">
+        <h3>Signals of a low-volatility design</h3>
+        <ul>
+          <li>Payout multipliers relatively even across the paytable</li>
+          <li>Higher hit frequency, often 30% or more</li>
+          <li>Meaningful win potential available from the base game, not just bonus features</li>
+          <li>Smaller gap between minimum and maximum weighted symbols</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="pro-tip">
+      <p class="pro-tip__label">Mzansi Pro-Tip</p>
+      <p>If a provider publishes a hit frequency percentage alongside a slot's RTP (Pragmatic Play and several other major studios do, in their public game information sheets), treat it as a more reliable volatility signal than the marketing description alone. A slot marketed as "medium-high volatility" with a hit frequency under 20% will play meaningfully swingier than one at 28-30%, even though both might carry the same general label. When that detail isn't published, providers' own internal 1-5 volatility ratings are still a reasonable proxy, but they're a coarser measurement than hit frequency and max win data combined.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <h2>How volatility is actually measured, not just designed</h2>
+    <p>Once a studio builds the mathematical model behind a slot — the paytable, reel weighting, feature trigger rates — that model gets run through millions or billions of simulated spins before the game ever reaches a live casino floor or platform. This simulation process is what produces the actual, verifiable RTP and volatility figures, rather than those numbers being estimated or assumed. It's also the same simulation data that independent testing labs use to certify a game's RNG and payout behaviour before it's approved for real-money play in regulated markets.</p>
+    <p>Statistically, volatility is often expressed internally (though rarely shown to players directly) as the standard deviation of payout outcomes across those simulated spins — a low standard deviation means outcomes cluster close to the average, a high standard deviation means outcomes are spread wide, which is the mathematical definition underlying the more intuitive "small wins vs big swingy wins" description most players are familiar with. This is also why volatility, unlike RTP, doesn't have a single standardised public disclosure format across the industry — providers use their own 1-5 or "low/medium/high" scales, which is part of why understanding the underlying mechanics described in this guide is more useful than relying on the label alone.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <h2>Matching volatility design to your own bankroll and play style</h2>
+    <p>Understanding these mechanics has a genuinely practical payoff: it lets you reason about a new, unfamiliar slot's likely behaviour even before you've played it, just from reading its published RTP, hit frequency (where available) and maximum win multiplier. A title with a modest maximum win of 500x and a hit frequency above 30% is very likely to play as low-to-medium volatility regardless of how it's marketed; a title advertising a 10,000x maximum win with feature-heavy bonus rounds is almost certainly high volatility, even without an explicit rating shown.</p>
+    <p>This matters directly for bankroll planning. High-volatility slots require a larger bankroll relative to your bet size to comfortably ride out the longer dry spells between hits without running out of funds before a big win materialises — see our <a href="/guides/bankroll-management-tips/">bankroll management guide</a> and <a href="/guides/high-volatility-slots-for-big-wins/">high volatility slots for big wins guide</a> for how to size sessions accordingly. Lower-volatility titles, by contrast, suit smaller, steadier budgets well — our <a href="/guides/low-stakes-slots-for-small-budgets/">low-stakes slots for small budgets guide</a> covers that end of the spectrum. Neither approach is objectively better; they simply suit different bankrolls, session lengths and risk appetites.</p>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Common questions</p>
+      <h2>Frequently asked questions</h2>
+    </div>
+    <div class="faq">
+      <details class="faq-item">
+        <summary class="faq-item__q">What are the main design factors that determine a slot's volatility?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">Four main levers: paytable design (how payouts are spread between common and rare combinations), hit frequency (how often any win occurs), symbol/reel weighting (how often each symbol appears), and maximum win potential, usually concentrated in bonus features.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Can two slots have the same RTP but different volatility?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">Yes. RTP is a long-run average return, while volatility describes how that return is distributed across individual spins. Two slots can both target 96% RTP while having completely different hit frequencies and payout spreads.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">What is hit frequency and how does it relate to volatility?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">Hit frequency is the percentage of spins that produce any win. Lower hit frequency generally correlates with higher volatility, since rarer wins need to pay proportionally more to maintain the same overall RTP.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Is volatility the same thing as house edge?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">No. House edge (the inverse of RTP) determines the long-run average cost of play. Volatility describes the pattern of wins and losses along the way to that average. Two slots can share the same house edge with very different volatility.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Why do bonus features carry most of the win potential in high-volatility slots?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">Because designers concentrate rare, large payouts in features that trigger infrequently, which is mathematically what produces a high-volatility profile while still allowing the base game to fund the overall RTP target.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Is there a standardised scale for measuring slot volatility?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">Not a single industry-wide standard. Different providers use their own scales, commonly a 1-5 rating or low/medium/high labels. Hit frequency and maximum win multiplier, where published, are more precise technical signals than the label alone.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Does higher volatility mean a slot is rigged or unfair?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">No. Volatility is a legitimate, independently testable design choice, not a sign of unfairness. Every properly licensed and RNG-certified slot, regardless of volatility, pays out according to its published or verified RTP over the long run.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">How is this different from the basic slot volatility guide on this site?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">Our what is slot volatility guide covers the core definition and how to choose games based on it. This guide goes deeper into the actual design mechanics — paytable structure, reel weighting and simulation — that produce a volatility rating in the first place.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="rg-box">
+      <strong>18+</strong>
+      <span>Gambling can be addictive. Play responsibly and only with money you can afford to lose. Free, confidential support is available from the <strong>National Responsible Gambling Programme</strong> — call <a href="tel:0800006008">0800 006 008</a>, 24/7. Read our full <a href="/responsible-gambling/">responsible gambling guide</a>.</span>
+    </div>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>MzansiSpins</h4>
+        <p class="text-muted small" style="max-width:32ch;">Independent casino comparisons and player education for South Africa.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Reviews</h4>
+        <a href="/reviews/pantherbet/">Pantherbet</a>
+        <a href="/reviews/10bet/">10bet</a>
+        <a href="/reviews/hollywoodbets/">Hollywoodbets</a>
+      </div>
+      <div class="footer-col">
+        <h4>Guides</h4>
+        <a href="/guides/">All Guides</a>
+        <a href="/#compare">Compare casinos</a>
+        <a href="/payment-methods/">Payment methods</a>
+        <a href="/bonuses/">Bonuses</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="/about/">About Us</a>
+        <a href="/how-we-rate-casinos/">How We Rate Casinos</a>
+        <a href="/editorial-guidelines/">Editorial Guidelines</a>
+        <a href="/contact/">Contact Us</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/terms-of-use/">Terms of Use</a>
+        <a href="/advertising-disclosure/">Advertising Disclosure</a>
+        <a href="/responsible-gambling/">Responsible Gambling</a>
+      </div>
+    </div>
+    <p class="disclosure">
+      Advertising disclosure: MzansiSpins is an independent affiliate site. We may earn a commission when you sign up through links on this page, at no extra cost to you. Read our full <a href="/advertising-disclosure/">advertising disclosure</a> and <a href="/how-we-rate-casinos/">rating methodology</a>. Bonus terms, minimum deposits and wagering requirements are set by each operator and can change; always confirm current terms on the operator's site before depositing. MzansiSpins does not accept players under the age of 18.
+    </p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What Makes a Slot Volatile? A Full Technical Breakdown",
+  "description": "A technical look at how slot volatility is engineered: paytable design, hit frequency, symbol distribution and max win potential, explained for SA players.",
+  "author": { "@type": "Organization", "name": "MzansiSpins" },
+  "publisher": { "@type": "Organization", "name": "MzansiSpins" },
+  "datePublished": "2026-07-10",
+  "dateModified": "2026-07-10"
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What are the main design factors that determine a slot's volatility?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Four main levers: paytable design, hit frequency, symbol/reel weighting, and maximum win potential, usually concentrated in bonus features." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can two slots have the same RTP but different volatility?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. RTP is a long-run average return, while volatility describes how that return is distributed across individual spins." }
+    },
+    {
+      "@type": "Question",
+      "name": "What is hit frequency and how does it relate to volatility?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Hit frequency is the percentage of spins that produce any win. Lower hit frequency generally correlates with higher volatility." }
+    },
+    {
+      "@type": "Question",
+      "name": "Is volatility the same thing as house edge?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. House edge determines the long-run average cost of play. Volatility describes the pattern of wins and losses along the way to that average." }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do bonus features carry most of the win potential in high-volatility slots?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Because designers concentrate rare, large payouts in features that trigger infrequently, which is mathematically what produces a high-volatility profile." }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a standardised scale for measuring slot volatility?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Not a single industry-wide standard. Different providers use their own scales, commonly a 1-5 rating or low/medium/high labels." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does higher volatility mean a slot is rigged or unfair?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Volatility is a legitimate, independently testable design choice, not a sign of unfairness." }
+    },
+    {
+      "@type": "Question",
+      "name": "How is this different from the basic slot volatility guide on this site?",
+      "acceptedAnswer": { "@type": "Answer", "text": "The basic guide covers the core definition and how to choose games based on it. This guide goes deeper into the actual design mechanics that produce a volatility rating in the first place." }
+    }
+  ]
+}
+</script>
+
+<script src="/assets/js/main.js"></script>
+</body>
+</html>

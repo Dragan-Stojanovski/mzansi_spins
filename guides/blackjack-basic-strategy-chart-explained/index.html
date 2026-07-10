@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blackjack Basic Strategy Chart Explained | MzansiSpins</title>
+<meta name="description" content="Learn to read a blackjack basic strategy chart, why it cuts the house edge below 1%, and why online RNG shuffles mean card counting doesn't apply.">
+<link rel="canonical" href="https://mzansispins.com/guides/blackjack-basic-strategy-chart-explained/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Blackjack Basic Strategy Chart Explained">
+<meta property="og:description" content="How to read a basic strategy chart and why it reduces the house edge to under 1%.">
+<meta property="og:locale" content="en_ZA">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="site-nav__inner">
+    <a href="/" class="logo"><span class="logo__mark"></span>Mzansi<span class="dim">Spins</span></a>
+    <ul class="nav-links">
+      <li><a href="/#compare">Compare Casinos</a></li>
+      <li class="nav-dropdown">
+        <div class="nav-dropdown__row">
+          <a href="/casinos/">Casinos</a>
+          <button class="nav-dropdown__caret" type="button" aria-expanded="false" aria-label="Toggle casinos menu">▾</button>
+        </div>
+        <div class="nav-dropdown__panel nav-dropdown__panel--compact">
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Rankings</p>
+            <a href="/casinos/best-online-casinos-south-africa/">Best Online Casinos</a>
+            <a href="/casinos/new-online-casinos-south-africa/">New Online Casinos</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Trust &amp; Safety</p>
+            <a href="/casinos/legit-online-casinos-south-africa/">Legit Casinos</a>
+            <a href="/casinos/real-money-casinos-south-africa/">Real Money Casinos</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Games &amp; Apps</p>
+            <a href="/casinos/mobile-casino-apps-south-africa/">Mobile Casino Apps</a>
+            <a href="/casinos/aviator-game-south-africa/">Aviator Game</a>
+            <a href="/casinos/slots-online-south-africa/">Online Slots</a>
+            <a href="/casinos/live-dealer-casinos-south-africa/">Live Dealer Casinos</a>
+          </div>
+          <div class="nav-dropdown__col--all">
+            <a href="/casinos/" class="nav-dropdown__all">View all casino guides →</a>
+          </div>
+        </div>
+      </li>
+      <li class="nav-dropdown">
+        <div class="nav-dropdown__row">
+          <a href="/payment-methods/">Payment Methods</a>
+          <button class="nav-dropdown__caret" type="button" aria-expanded="false" aria-label="Toggle payment methods menu">▾</button>
+        </div>
+        <div class="nav-dropdown__panel">
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Instant EFT</p>
+            <a href="/payment-methods/ozow/">Ozow</a>
+            <a href="/payment-methods/payfast/">Payfast</a>
+            <a href="/payment-methods/eftsecure/">EFTsecure</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Vouchers &amp; Cash</p>
+            <a href="/payment-methods/1voucher/">1Voucher</a>
+            <a href="/payment-methods/ott-voucher/">OTT Voucher</a>
+            <a href="/payment-methods/bluvoucher/">BluVoucher</a>
+            <a href="/payment-methods/easypay/">EasyPay</a>
+            <a href="/payment-methods/kazang/">Kazang</a>
+            <a href="/payment-methods/atm-cash-deposit/">ATM Cash Deposit</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">E-Wallets &amp; Apps</p>
+            <a href="/payment-methods/capitec-pay/">Capitec Pay</a>
+            <a href="/payment-methods/zapper-snapscan/">Zapper &amp; SnapScan</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Crypto</p>
+            <a href="/payment-methods/crypto/">Bitcoin, USDT &amp; ETH</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Cards</p>
+            <a href="/payment-methods/visa-mastercard/">Visa &amp; Mastercard</a>
+          </div>
+          <div class="nav-dropdown__col--all">
+            <a href="/payment-methods/" class="nav-dropdown__all">View all payment guides →</a>
+          </div>
+        </div>
+      </li>
+      <li class="nav-dropdown">
+        <div class="nav-dropdown__row">
+          <a href="/bonuses/">Bonuses</a>
+          <button class="nav-dropdown__caret" type="button" aria-expanded="false" aria-label="Toggle bonuses menu">▾</button>
+        </div>
+        <div class="nav-dropdown__panel nav-dropdown__panel--compact">
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Deposit Bonuses</p>
+            <a href="/bonuses/welcome-bonuses/">Welcome Bonuses</a>
+            <a href="/bonuses/deposit-match-bonuses/">Deposit Match</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">No Deposit</p>
+            <a href="/bonuses/no-deposit-bonuses/">No Deposit Bonuses</a>
+            <a href="/bonuses/free-spins/">Free Spins</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Ongoing</p>
+            <a href="/bonuses/cashback-bonuses/">Cashback</a>
+            <a href="/bonuses/vip-loyalty-programs/">VIP &amp; Loyalty</a>
+          </div>
+          <div class="nav-dropdown__col--all">
+            <a href="/bonuses/" class="nav-dropdown__all">View all bonus guides →</a>
+          </div>
+        </div>
+      </li>
+      <li><a href="/guides/">Guides</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </div>
+</nav>
+
+<header class="rhero">
+  <div class="wrap">
+    <p class="eyebrow">Guide · Updated July 2026</p>
+    <h1>Blackjack Basic Strategy Chart Explained, Step by Step</h1>
+    <p class="rhero__meta">A basic strategy chart tells you the statistically correct play for every hand combination against every dealer up-card, cutting the house edge to under 1% on most blackjack tables. This guide explains how to read one, why it works, and why card counting has no place in online blackjack.</p>
+    <div class="rhero__stats">
+      <div class="stat"><div class="stat__label">House edge, no strategy</div><div class="stat__val">~2%</div></div>
+      <div class="stat"><div class="stat__label">House edge, basic strategy</div><div class="stat__val">Under 1%</div></div>
+      <div class="stat"><div class="stat__label">Chart axes</div><div class="stat__val">Your hand × dealer card</div></div>
+      <div class="stat"><div class="stat__label">Card counting online</div><div class="stat__val">Not applicable</div></div>
+    </div>
+  </div>
+</header>
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <h2>What a basic strategy chart actually is</h2>
+    <p>A basic strategy chart is a grid — usually presented as a table with your hand total running down the left-hand side and the dealer's visible up-card running along the top — that tells you the mathematically optimal action (hit, stand, double down, split, or occasionally surrender) for every single possible combination of the two. It isn't a guess, a hunch, or a "system" in the same sense as a roulette betting progression. It's the output of exhaustive computer simulation across millions of simulated hands, calculating the exact play at every decision point that minimises the house's statistical advantage over you. Crucially, basic strategy doesn't require you to track or remember anything about previous hands — every decision is based purely on the two (or more) cards in front of you and the single dealer card you can see, which makes it exactly as usable online, against an RNG shuffle every round, as it is at a physical table.</p>
+    <p>Blackjack's house edge without any strategy at all sits around 2%, which is already lower than most casino games, but a player making decisions by feel — hitting on 16 because it "feels safe," standing on 12 because busting scares them — routinely gives back an extra 2–4% through suboptimal choices. Basic strategy closes almost all of that gap, typically pushing the house edge under 1% depending on the exact table rules (number of decks, whether the dealer hits or stands on soft 17, doubling restrictions). That's the lowest house edge of any commonly available casino game when played correctly, which is exactly why blackjack has such a strong reputation among players who care about the underlying math. For more on how that edge compares across different games, see our <a href="/guides/understanding-casino-house-edge/">house edge guide</a>.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Reading the chart</p>
+      <h2>How to read a basic strategy chart, step by step</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="step__num">1</span><div><h4>Identify your hand type first</h4><p>Basic strategy charts are split into three sections: hard totals (no ace, or an ace counted as 1), soft totals (a hand containing an ace counted as 11), and pairs (two matching cards, where splitting becomes an option). Find which section your current hand falls into before reading anything else.</p></div></div>
+      <div class="step"><span class="step__num">2</span><div><h4>Find your row</h4><p>Within that section, locate the row matching your hand total — for a hard hand, that's simply the sum of your cards (for example, a 10 and a 6 is a hard 16).</p></div></div>
+      <div class="step"><span class="step__num">3</span><div><h4>Find the dealer's column</h4><p>Across the top of the chart, find the column matching the dealer's single visible up-card, ranging from 2 through Ace.</p></div></div>
+      <div class="step"><span class="step__num">4</span><div><h4>Read the intersection</h4><p>Where your row and the dealer's column meet is your correct play, usually abbreviated: H (hit), S (stand), D (double down if allowed, otherwise hit), P (split), or Rs (surrender if allowed, otherwise hit).</p></div></div>
+      <div class="step"><span class="step__num">5</span><div><h4>Apply it every single hand, no exceptions</h4><p>Basic strategy only delivers its full house-edge reduction if followed consistently. Deviating "because this feels different" reintroduces exactly the gap in player edge that the chart exists to close.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Common scenarios</p>
+      <h2>Example plays from a standard basic strategy chart</h2>
+    </div>
+    <div class="bank-table__wrap">
+      <table class="bank-table">
+        <thead><tr><th>Your hand</th><th>Dealer shows</th><th>Correct play</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Hard 16</td><td>7 through Ace</td><td>Hit</td><td>Dealer has a strong up-card; standing on 16 loses more often than the bust risk from hitting.</td></tr>
+          <tr><td>Hard 16</td><td>2 through 6</td><td>Stand</td><td>Dealer is likely to bust with a weak up-card, so standing lets the dealer take the risk instead of you.</td></tr>
+          <tr><td>Hard 11</td><td>Any card except Ace</td><td>Double down</td><td>11 is the strongest possible doubling total — a high probability of drawing a 10-value card to make 21.</td></tr>
+          <tr><td>Soft 18 (A+7)</td><td>9, 10 or Ace</td><td>Hit</td><td>Soft hands can't bust on the next card, so hitting a marginal soft 18 against a strong dealer card is free value.</td></tr>
+          <tr><td>Pair of 8s</td><td>Any card</td><td>Split</td><td>A hard 16 is one of the worst hands in blackjack; splitting into two hands starting at 8 is almost always better.</td></tr>
+          <tr><td>Pair of 10s</td><td>Any card</td><td>Stand (never split)</td><td>20 is already a near-unbeatable hand — splitting trades a strong guaranteed position for two uncertain ones.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="text-muted small" style="margin-top:1rem;">These six examples cover some of the most common — and most frequently misplayed — decision points. A full chart covers every hard total from 5–21, every soft total from A,2 through A,9, and every pair from 2s through Aces, each cross-referenced against all ten possible dealer up-cards.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="pro-tip">
+      <p class="pro-tip__label">Mzansi Pro-Tip</p>
+      <p>Keep a basic strategy chart open on a second screen or tab during your first several sessions rather than trying to memorise it all at once. There's no penalty for referencing it — online blackjack has no time pressure from a table full of other players waiting on you the way a physical casino might, so slow down, check the chart, and make the correct play every time rather than guessing and hoping muscle memory catches up later. Consistency matters more than speed for actually capturing the house-edge reduction basic strategy offers.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <h2>Why card counting doesn't apply to online blackjack</h2>
+    <p>Card counting is a technique developed for physical, multi-deck shoe blackjack, where a fixed set of cards is dealt down through the shoe over many hands before being reshuffled. Because the same physical cards are being progressively removed from play, a skilled counter can track the ratio of high to low cards remaining in the shoe and adjust bet size when the remaining cards statistically favour the player — a real, mathematically sound edge in that specific physical context, though a slow and error-prone one to execute in practice.</p>
+    <p>Online blackjack, whether RNG-based or streamed from a live dealer studio using continuous shuffling technology, works fundamentally differently. In RNG online blackjack, the deck is effectively reshuffled — mathematically re-randomised — before or during every single hand, meaning there is no depleting shoe to track and no "remaining cards" whose composition shifts predictably as a session progresses. Every hand is dealt from what is, statistically, a fresh shuffle. That makes card counting not just difficult but structurally meaningless online: there's no persistent, trackable deck state for a count to describe. Many live dealer blackjack tables you'll find at operators like Pantherbet and 10bet also use continuous shuffle machines for exactly this reason, closing the same loophole even where a physical shoe and physical cards are involved. For more on how online randomness is generated and verified, see our <a href="/guides/how-random-number-generators-work/">RNG guide</a> and our <a href="/guides/how-to-play-live-dealer-games/">live dealer games guide</a>.</p>
+    <p>What this means practically is that basic strategy — not card counting — is the entire toolkit available to an online blackjack player who wants to play with a minimised house edge. That's not a downgrade from land-based play so much as a reflection of how differently online and continuously-shuffled games are structured. Basic strategy alone, applied consistently, is what gets you to that sub-1% house edge figure — no additional technique closes the gap further in an online context.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="pc-grid">
+      <div class="pc-box pc-box--pro">
+        <h3>What basic strategy gets you</h3>
+        <ul>
+          <li>House edge reduced to under 1% on most standard tables</li>
+          <li>A clear, repeatable decision for every hand and dealer up-card combination</li>
+          <li>Removes emotional, feel-based decisions that quietly cost 2–4% extra</li>
+          <li>Works identically online and at a physical table — no memory of past hands required</li>
+          <li>Free to learn and reference; no special software or tracking needed</li>
+        </ul>
+      </div>
+      <div class="pc-box pc-box--con">
+        <h3>What it doesn't do</h3>
+        <ul>
+          <li>Doesn't eliminate the house edge entirely — a small statistical disadvantage remains</li>
+          <li>Doesn't guarantee winning any individual hand or session</li>
+          <li>Exact optimal plays shift slightly depending on specific table rules (deck count, soft 17 rules)</li>
+          <li>Requires consistent application — deviating from the chart re-opens the gap it closes</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <h2>Table rule variations that shift the chart slightly</h2>
+    <p>Not every blackjack table uses identical rules, and small rule differences change the mathematically optimal play at the margins, along with the exact house edge basic strategy delivers. The number of decks in play is one factor — single-deck games favour the player marginally more than six- or eight-deck shoes, all else equal, though single-deck online games are less common than multi-deck RNG variants. Whether the dealer stands or hits on a soft 17 (a hand like Ace-6) is another meaningful variation: dealer-stands-on-soft-17 rules are better for the player, since the dealer has one fewer chance to improve a marginal hand.</p>
+    <p>Doubling restrictions matter too — some tables only allow doubling on hard totals of 9, 10 or 11, while more player-friendly tables allow doubling on any two-card total, which opens up more profitable doubling opportunities that a restrictive chart wouldn't include. Surrender availability (the option to forfeit half your bet and end the hand immediately on a clearly unfavourable total) is a further variable — late surrender, where offered, shaves a small additional fraction off the house edge for hands like a hard 16 against a dealer Ace. Before sitting down at any real-money blackjack table, check the specific table rules displayed in the game information panel and make sure the basic strategy chart you're referencing matches those rules — a chart built for six-deck, dealer-stands-on-soft-17 rules will occasionally recommend a slightly different play than one built for a different rule set.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <h2>Practising basic strategy before you play for real money</h2>
+    <p>The best way to internalise a basic strategy chart is repetition against real hands, and free-play or demo mode at any of the operators we track lets you do exactly that without risking a single Rand. Play demo blackjack with the chart open, force yourself to check it before every decision for the first several sessions, and you'll find the correct plays becoming automatic well before you ever need to reference the chart for a straightforward hand like a hard 11 or a pair of Aces. Our <a href="/guides/free-play-demo-mode-explained/">free play and demo mode guide</a> covers how to access demo tables, and our <a href="/guides/how-to-practice-casino-games-risk-free/">practising casino games risk-free guide</a> extends the same idea to other table games.</p>
+    <p>Once you're comfortable applying basic strategy consistently, our <a href="/guides/how-to-play-blackjack-online/">how to play blackjack online guide</a> covers full table mechanics, side bets and etiquette, and our <a href="/guides/how-to-play-multi-hand-blackjack/">multi-hand blackjack guide</a> explains how basic strategy applies when you're playing more than one hand simultaneously. For where to actually play, all three operators we track carry blackjack — see our <a href="/casinos/live-dealer-casinos-south-africa/">live dealer casinos guide</a> for streamed tables, or check individual reviews for <a href="/reviews/pantherbet/">Pantherbet</a>, <a href="/reviews/10bet/">10bet</a> and <a href="/reviews/hollywoodbets/">Hollywoodbets</a>.</p>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Before you play</p>
+      <h2>Frequently asked questions</h2>
+    </div>
+    <div class="faq">
+      <details class="faq-item">
+        <summary class="faq-item__q">What is blackjack basic strategy?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">Basic strategy is a chart showing the statistically optimal play — hit, stand, double, split or surrender — for every combination of your hand and the dealer's visible up-card, calculated through exhaustive simulation to minimise the house edge.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">How much does basic strategy reduce the house edge?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">Blackjack's house edge without strategy sits around 2%. Applied consistently, basic strategy typically reduces that to under 1%, depending on the specific table's deck count and rules — the lowest house edge of any commonly available casino game.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Does card counting work on online blackjack?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">No. Online blackjack, whether RNG-based or live dealer, is effectively reshuffled before or during every hand, so there's no depleting shoe with a trackable card composition for a count to describe. Basic strategy is the full toolkit available online.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Can I use a basic strategy chart while playing for real money?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">Yes — there's no rule against referencing a chart while playing online blackjack, and no time pressure from other players the way there might be at a physical table. Keeping one open on a second screen is a completely normal approach.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Do table rules change the correct basic strategy play?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">Yes, slightly. Deck count, whether the dealer hits or stands on soft 17, doubling restrictions and surrender availability all shift the mathematically optimal play at the margins. Check a table's specific rules before relying on a chart.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Is basic strategy the same as a betting system?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">No. A betting system like Martingale adjusts stake size based on previous outcomes and doesn't change the house edge. Basic strategy adjusts your in-hand decisions (hit, stand, double, split) based on the cards you can actually see, and genuinely does reduce the house edge.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Where can I practise basic strategy for free?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">Demo or free-play blackjack tables, available at most operators before you deposit, let you practise applying a basic strategy chart against real hands with no financial risk. See our <a href="/guides/free-play-demo-mode-explained/">demo mode guide</a> for details.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Does basic strategy guarantee I'll win?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">No. Basic strategy minimises the house's statistical edge over the long run, but a small edge remains, and any individual hand or session can still go either way. It's a house-edge reduction tool, not a guarantee.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="rg-box">
+      <strong>18+</strong>
+      <span>Gambling can be addictive. Play responsibly and only with money you can afford to lose. Free, confidential support is available from the <strong>National Responsible Gambling Programme</strong> — call <a href="tel:0800006008">0800 006 008</a>, 24/7. Read our full <a href="/responsible-gambling/">responsible gambling guide</a>.</span>
+    </div>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>MzansiSpins</h4>
+        <p class="text-muted small" style="max-width:32ch;">Independent casino comparisons and player education for South Africa.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Reviews</h4>
+        <a href="/reviews/pantherbet/">Pantherbet</a>
+        <a href="/reviews/10bet/">10bet</a>
+        <a href="/reviews/hollywoodbets/">Hollywoodbets</a>
+      </div>
+      <div class="footer-col">
+        <h4>Guides</h4>
+        <a href="/guides/">All Guides</a>
+        <a href="/#compare">Compare casinos</a>
+        <a href="/payment-methods/">Payment methods</a>
+        <a href="/bonuses/">Bonuses</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="/about/">About Us</a>
+        <a href="/how-we-rate-casinos/">How We Rate Casinos</a>
+        <a href="/editorial-guidelines/">Editorial Guidelines</a>
+        <a href="/contact/">Contact Us</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/terms-of-use/">Terms of Use</a>
+        <a href="/advertising-disclosure/">Advertising Disclosure</a>
+        <a href="/responsible-gambling/">Responsible Gambling</a>
+      </div>
+    </div>
+    <p class="disclosure">
+      Advertising disclosure: MzansiSpins is an independent affiliate site. We may earn a commission when you sign up through links on this page, at no extra cost to you. Read our full <a href="/advertising-disclosure/">advertising disclosure</a> and <a href="/how-we-rate-casinos/">rating methodology</a>. Bonus terms, minimum deposits and wagering requirements are set by each operator and can change; always confirm current terms on the operator's site before depositing. MzansiSpins does not accept players under the age of 18.
+    </p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Blackjack Basic Strategy Chart Explained, Step by Step",
+  "description": "Learn to read a blackjack basic strategy chart, why it cuts the house edge below 1%, and why online RNG shuffles mean card counting doesn't apply.",
+  "author": { "@type": "Organization", "name": "MzansiSpins" },
+  "publisher": { "@type": "Organization", "name": "MzansiSpins" },
+  "datePublished": "2026-07-10",
+  "dateModified": "2026-07-10"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is blackjack basic strategy?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Basic strategy is a chart showing the statistically optimal play for every combination of your hand and the dealer's visible up-card, calculated through exhaustive simulation to minimise the house edge." }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does basic strategy reduce the house edge?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Blackjack's house edge without strategy sits around 2%. Applied consistently, basic strategy typically reduces that to under 1%, depending on the specific table's rules." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does card counting work on online blackjack?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Online blackjack is effectively reshuffled before or during every hand, so there's no depleting shoe with a trackable card composition. Basic strategy is the full toolkit available online." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use a basic strategy chart while playing for real money?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes — there's no rule against referencing a chart while playing online blackjack, and no time pressure from other players the way there might be at a physical table." }
+    },
+    {
+      "@type": "Question",
+      "name": "Do table rules change the correct basic strategy play?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes, slightly. Deck count, whether the dealer hits or stands on soft 17, doubling restrictions and surrender availability all shift the mathematically optimal play at the margins." }
+    },
+    {
+      "@type": "Question",
+      "name": "Is basic strategy the same as a betting system?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. A betting system adjusts stake size based on previous outcomes and doesn't change the house edge. Basic strategy adjusts your in-hand decisions based on the cards you can see, and genuinely reduces the house edge." }
+    },
+    {
+      "@type": "Question",
+      "name": "Where can I practise basic strategy for free?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Demo or free-play blackjack tables, available at most operators before you deposit, let you practise applying a basic strategy chart against real hands with no financial risk." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does basic strategy guarantee I'll win?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Basic strategy minimises the house's statistical edge over the long run, but a small edge remains, and any individual hand or session can still go either way." }
+    }
+  ]
+}
+</script>
+
+<script src="/assets/js/main.js"></script>
+</body>
+</html>

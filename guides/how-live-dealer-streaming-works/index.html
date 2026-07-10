@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How Live Dealer Streaming Works | MzansiSpins</title>
+<meta name="description" content="How live dealer casino streaming actually works: studio setup, optical and RFID card recognition, latency handling, and how the video feed connects to your bet in real time.">
+<link rel="canonical" href="https://mzansispins.com/guides/how-live-dealer-streaming-works/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How Live Dealer Streaming Works">
+<meta property="og:description" content="The studio technology behind live dealer casino games — cameras, card recognition, latency and how your bet syncs to the stream.">
+<meta property="og:locale" content="en_ZA">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="site-nav__inner">
+    <a href="/" class="logo"><span class="logo__mark"></span>Mzansi<span class="dim">Spins</span></a>
+    <ul class="nav-links">
+      <li><a href="/#compare">Compare Casinos</a></li>
+      <li class="nav-dropdown">
+        <div class="nav-dropdown__row">
+          <a href="/casinos/">Casinos</a>
+          <button class="nav-dropdown__caret" type="button" aria-expanded="false" aria-label="Toggle casinos menu">▾</button>
+        </div>
+        <div class="nav-dropdown__panel nav-dropdown__panel--compact">
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Rankings</p>
+            <a href="/casinos/best-online-casinos-south-africa/">Best Online Casinos</a>
+            <a href="/casinos/new-online-casinos-south-africa/">New Online Casinos</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Trust &amp; Safety</p>
+            <a href="/casinos/legit-online-casinos-south-africa/">Legit Casinos</a>
+            <a href="/casinos/real-money-casinos-south-africa/">Real Money Casinos</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Games &amp; Apps</p>
+            <a href="/casinos/mobile-casino-apps-south-africa/">Mobile Casino Apps</a>
+            <a href="/casinos/aviator-game-south-africa/">Aviator Game</a>
+            <a href="/casinos/slots-online-south-africa/">Online Slots</a>
+            <a href="/casinos/live-dealer-casinos-south-africa/">Live Dealer Casinos</a>
+          </div>
+          <div class="nav-dropdown__col--all">
+            <a href="/casinos/" class="nav-dropdown__all">View all casino guides →</a>
+          </div>
+        </div>
+      </li>
+      <li class="nav-dropdown">
+        <div class="nav-dropdown__row">
+          <a href="/payment-methods/">Payment Methods</a>
+          <button class="nav-dropdown__caret" type="button" aria-expanded="false" aria-label="Toggle payment methods menu">▾</button>
+        </div>
+        <div class="nav-dropdown__panel">
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Instant EFT</p>
+            <a href="/payment-methods/ozow/">Ozow</a>
+            <a href="/payment-methods/payfast/">Payfast</a>
+            <a href="/payment-methods/eftsecure/">EFTsecure</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Vouchers &amp; Cash</p>
+            <a href="/payment-methods/1voucher/">1Voucher</a>
+            <a href="/payment-methods/ott-voucher/">OTT Voucher</a>
+            <a href="/payment-methods/bluvoucher/">BluVoucher</a>
+            <a href="/payment-methods/easypay/">EasyPay</a>
+            <a href="/payment-methods/kazang/">Kazang</a>
+            <a href="/payment-methods/atm-cash-deposit/">ATM Cash Deposit</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">E-Wallets &amp; Apps</p>
+            <a href="/payment-methods/capitec-pay/">Capitec Pay</a>
+            <a href="/payment-methods/zapper-snapscan/">Zapper &amp; SnapScan</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Crypto</p>
+            <a href="/payment-methods/crypto/">Bitcoin, USDT &amp; ETH</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Cards</p>
+            <a href="/payment-methods/visa-mastercard/">Visa &amp; Mastercard</a>
+          </div>
+          <div class="nav-dropdown__col--all">
+            <a href="/payment-methods/" class="nav-dropdown__all">View all payment guides →</a>
+          </div>
+        </div>
+      </li>
+      <li class="nav-dropdown">
+        <div class="nav-dropdown__row">
+          <a href="/bonuses/">Bonuses</a>
+          <button class="nav-dropdown__caret" type="button" aria-expanded="false" aria-label="Toggle bonuses menu">▾</button>
+        </div>
+        <div class="nav-dropdown__panel nav-dropdown__panel--compact">
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Deposit Bonuses</p>
+            <a href="/bonuses/welcome-bonuses/">Welcome Bonuses</a>
+            <a href="/bonuses/deposit-match-bonuses/">Deposit Match</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">No Deposit</p>
+            <a href="/bonuses/no-deposit-bonuses/">No Deposit Bonuses</a>
+            <a href="/bonuses/free-spins/">Free Spins</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Ongoing</p>
+            <a href="/bonuses/cashback-bonuses/">Cashback</a>
+            <a href="/bonuses/vip-loyalty-programs/">VIP &amp; Loyalty</a>
+          </div>
+          <div class="nav-dropdown__col--all">
+            <a href="/bonuses/" class="nav-dropdown__all">View all bonus guides →</a>
+          </div>
+        </div>
+      </li>
+      <li><a href="/guides/">Guides</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </div>
+</nav>
+
+<header class="rhero">
+  <div class="wrap">
+    <p class="eyebrow">Guide · Updated July 2026</p>
+    <h1>How Live Dealer Streaming Actually Works</h1>
+    <p class="rhero__meta">A live dealer table is part TV production, part casino floor and part real-time software system. Here's how the studio, the cameras, the card-recognition technology and your bet all connect into a single live stream that settles in seconds.</p>
+    <div class="rhero__stats">
+      <div class="stat"><div class="stat__label">Typical latency</div><div class="stat__val">Under 1 second</div></div>
+      <div class="stat"><div class="stat__label">Card recognition</div><div class="stat__val">Optical + RFID</div></div>
+      <div class="stat"><div class="stat__label">Cameras per table</div><div class="stat__val">4–8 angles</div></div>
+      <div class="stat"><div class="stat__label">Stream uptime</div><div class="stat__val">24/7</div></div>
+    </div>
+  </div>
+</header>
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <h2>The studio behind the stream</h2>
+    <p>Every live dealer game you play online is filmed in a dedicated studio built specifically for broadcasting casino games, not a converted casino floor or a webcam bolted to a normal table. These studios are operated by specialist game providers — companies that build and run the physical tables, cameras and software, then license the resulting live feed to multiple online casinos simultaneously, which is why you'll often see the same studio's roulette or blackjack table available across several different operators at once. A single studio complex typically houses dozens of individual tables running in parallel, each dedicated to one specific game and staffed by its own trained dealer, with the entire facility built around consistent lighting, soundproofing and a controlled broadcast environment that a normal casino floor was never designed to provide.</p>
+    <p>Each table sits inside its own broadcast set, usually themed to match the game — a roulette table with its wheel positioned for camera visibility, a blackjack table with the shoe and discard tray placed for optimal card recognition, a game-show set built around whatever prop the format uses. Studio lighting is deliberately intense and evenly distributed, both so the video feed reads clearly on a small mobile phone screen and so the card and wheel recognition systems described below can do their job accurately. Dealers work fixed shifts on rotation, and studios run continuously around the clock, which is why you can find a live table open at effectively any hour, any day of the week.</p>
+    <p>If you're new to live dealer games generally, our <a href="/guides/how-to-play-live-dealer-games/">how to play live dealer games</a> guide is the right starting point for the basics — how a session works, how betting windows function, and what to expect at your first table. This guide goes one layer deeper, into the actual technology making the whole thing work.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Under the hood</p>
+      <h2>How your bet connects to a real, physical outcome</h2>
+      <p>The core technical challenge of live dealer gaming is converting a physical, real-world event — a card being dealt, a wheel stopping — into a piece of data your casino account can use to settle your bet, accurately and within a second or two.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="step__num">1</span><div><h4>Optical card recognition</h4><p>Specialised cameras positioned directly above the table read the value and suit of each card as it's dealt, using computer-vision software trained to recognise standard card markings instantly and reliably, even under studio lighting and at broadcast speed.</p></div></div>
+      <div class="step"><span class="step__num">2</span><div><h4>RFID-embedded cards and chips</h4><p>Many studios use playing cards embossed with a tiny RFID (radio-frequency identification) chip printed into each card, which a reader built into the table surface can detect the instant a card is placed down — providing a second, independent confirmation of every card's identity alongside the optical camera read.</p></div></div>
+      <div class="step"><span class="step__num">3</span><div><h4>Sensor-equipped wheels</h4><p>Live roulette wheels use sensors that track the exact pocket the ball settles in, feeding that result directly into the game's software the instant the wheel stops, rather than relying on a camera alone to interpret where the ball landed.</p></div></div>
+      <div class="step"><span class="step__num">4</span><div><h4>A game control unit (GCU)</h4><p>Every live table has a small device, usually built into the table itself, that converts everything the optical and RFID systems detect into digital data and pushes it into the game's software in real time — effectively the bridge between the physical table and the online game engine.</p></div></div>
+      <div class="step"><span class="step__num">5</span><div><h4>Your bet settles against that data</h4><p>The moment the GCU confirms a result, the game software matches it against every open bet at the table — yours included — and calculates payouts automatically, crediting winnings to player balances typically within a second or two of the physical outcome being confirmed.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="pc-grid">
+      <div class="pc-box pc-box--pro">
+        <h3>What the technology gets right</h3>
+        <ul>
+          <li>Dual optical + RFID card reading virtually eliminates misread cards</li>
+          <li>Results are generated by real physical events, not a computer algorithm alone</li>
+          <li>Video latency has dropped to well under a second on most modern connections</li>
+          <li>Multiple camera angles let you verify what's happening from more than one perspective</li>
+        </ul>
+      </div>
+      <div class="pc-box pc-box--con">
+        <h3>What can still affect your experience</h3>
+        <ul>
+          <li>Your own connection speed and data quality still affects stream smoothness</li>
+          <li>Betting windows close on a fixed timer regardless of your connection lag</li>
+          <li>Peak-hour studio traffic can occasionally add a short queue at popular tables</li>
+          <li>Mobile data usage is higher than RNG games due to continuous video streaming</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="pro-tip">
+      <p class="pro-tip__label">Mzansi Pro-Tip</p>
+      <p>If a live table's video feed looks slightly delayed compared to the on-screen betting timer, that's normal and doesn't affect fairness — the game control unit registers the physical result independently of what you're seeing on your screen, so your bet settles against the actual confirmed outcome, not against whatever frame happens to be buffering on your device at that moment. What does matter is your own connection quality during the betting window itself: if you're on unstable mobile data, place your bet a few seconds before the window closes rather than right at the buzzer, to avoid a bet failing to register due to a lag spike on your end.</p>
+      <p>If mobile data usage for live-streamed tables is a concern, our <a href="/guides/data-saving-tips-mobile-casino-play/">data saving tips for mobile casino play</a> guide covers practical ways to reduce how much data live tables consume, including lowering stream quality where the option is available.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <h2>Latency: why it matters and how studios manage it</h2>
+    <p>Latency — the delay between something happening at the physical table and it appearing on your screen — is the single biggest engineering challenge in live dealer streaming, because unlike an on-demand video, a live casino stream has to stay perfectly synchronised with a real-time betting system handling potentially thousands of simultaneous players across many tables. Modern live dealer platforms typically achieve latency of under a second between the physical event and video delivery to your device, a dramatic improvement over early live-streaming casino technology from over a decade ago, which routinely ran several seconds behind.</p>
+    <p>That improvement comes from a combination of factors: dedicated content-delivery infrastructure that routes video through servers geographically closer to the viewer rather than a single central source, video compression technology optimised specifically for low-latency streaming rather than pre-recorded playback, and — critically — the separation between the video feed and the actual game-result data described above. Because your bet settles against data from the game control unit rather than against what you visually see on the video stream, even a brief video buffering hiccup doesn't put your bet result at risk; the underlying result was already confirmed and recorded independently of the video layer.</p>
+    <p>On your end, the biggest controllable factor in latency and stream smoothness is your own connection. Wi-Fi generally outperforms mobile data for stream stability, though modern mobile networks handle live casino streaming well in most South African metro areas. If you regularly play on the go, our <a href="/guides/mobile-vs-desktop-casino-play/">mobile vs desktop casino play</a> guide covers the practical trade-offs between the two, and our <a href="/guides/load-shedding-and-online-casino-play/">load shedding and online casino play</a> guide addresses the specific connectivity disruptions South African players deal with more than most.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <h2>Multiple camera angles and production quality</h2>
+    <p>Most live tables run several camera angles simultaneously — a wide establishing shot of the full table, a close-up angle focused tightly on the card deal or wheel spin, and often a dedicated angle on the dealer for a more personal, engaging view during quieter moments in the round. Some platforms let you switch between these angles manually during play, while others automatically cut between them at key moments, borrowing a technique directly from live sports and TV broadcast production to keep the stream visually engaging rather than static.</p>
+    <p>This production layer sits entirely on top of the underlying game-result system and has no bearing on fairness or outcome — it exists purely to make the viewing experience feel more like a polished broadcast than a static security-camera feed. The distinction matters because it's easy to assume a slicker production means a "better" or more trustworthy table, when in reality the fairness of any live table comes down to the card-recognition and RFID systems working correctly behind the scenes, not the number of camera angles on display.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <h2>Why this matters for trust and fair play</h2>
+    <p>Understanding the technology behind a live stream is genuinely useful for a South African player deciding whether to trust a live table over an RNG (random number generator) game. Because outcomes are generated by real, physical cards and a real, physical wheel — verified independently by both optical cameras and RFID sensors — there's no algorithm determining results the way there is in an RNG slot or table game. That doesn't make live dealer games inherently fairer than a properly licensed and audited RNG game; it simply means the fairness question shifts from "is the algorithm properly randomised and audited" to "is the physical equipment and recognition technology working correctly," which reputable studios verify through their own regular equipment audits and licensing requirements.</p>
+    <p>For players who want to understand how randomness and fairness are verified on the RNG side of the casino instead, our <a href="/guides/how-random-number-generators-work/">how random number generators work</a> guide covers that separate but related topic in depth. And if you're deciding which format to prioritise in your own play — live dealer or RNG — our <a href="/guides/how-to-choose-a-safe-online-casino-south-africa/">how to choose a safe online casino</a> guide covers the licensing and verification signals worth checking regardless of which game format you prefer. All three operators we track — Pantherbet, 10bet and Hollywoodbets — run live dealer tables through established, licensed studio providers; see our <a href="/casinos/live-dealer-casinos-south-africa/">live dealer casinos guide</a> for a full comparison, or browse the <a href="/guides/">guides hub</a> for more on how specific live formats work.</p>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Before you play</p>
+      <h2>Frequently asked questions</h2>
+    </div>
+    <div class="faq">
+      <details class="faq-item">
+        <summary class="faq-item__q">How does a live dealer casino verify a card without human error?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">Through a combination of optical camera recognition, which reads each card's printed value and suit, and RFID chips embedded in the cards themselves, which a table-mounted reader detects independently. Using both systems together virtually eliminates misread cards.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Does video lag affect whether my bet is settled fairly?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">No. Your bet settles against data from the table's game control unit, which registers the physical result independently of the video feed. A buffering or lagging video stream doesn't change or delay the actual confirmed game outcome.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Where are live dealer games actually filmed?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">In dedicated broadcast studios built and operated by specialist live-casino game providers, not on a standard casino floor. These studios house many individual tables running in parallel and license their live feeds to multiple online casinos.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">How much latency is typical on a live casino stream?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">Modern live dealer platforms typically achieve well under a second of latency between the physical event at the table and video delivery to your device, thanks to dedicated low-latency streaming infrastructure.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Do live roulette wheels use sensors to detect the result?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">Yes. Live roulette wheels are fitted with sensors that detect exactly which pocket the ball settles in, feeding that result directly into the game software rather than relying solely on a camera to interpret the outcome visually.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Why do some tables offer multiple camera angles?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">Multiple angles are a production choice designed to make the broadcast more engaging, similar to sports coverage. They have no effect on how results are generated or verified — that happens through the card and wheel recognition systems, independent of which camera angle you're viewing.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Does live dealer streaming use more mobile data than RNG games?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">Yes, noticeably more, since it involves continuous video streaming rather than short animation clips. Our data saving tips for mobile casino play guide covers ways to reduce data usage on live tables specifically.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Is a live dealer game fairer than an RNG game?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">Not inherently — both can be fair when run by a properly licensed provider. Live games rely on verified physical equipment and dual card-recognition systems, while RNG games rely on audited random number generation software. Both are subject to independent testing under standard licensing requirements.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="rg-box">
+      <strong>18+</strong>
+      <span>Gambling can be addictive. Play responsibly and only with money you can afford to lose. Free, confidential support is available from the <strong>National Responsible Gambling Programme</strong> — call <a href="tel:0800006008">0800 006 008</a>, 24/7. Read our full <a href="/responsible-gambling/">responsible gambling guide</a>.</span>
+    </div>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>MzansiSpins</h4>
+        <p class="text-muted small" style="max-width:32ch;">Independent casino comparisons and player education for South Africa.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Reviews</h4>
+        <a href="/reviews/pantherbet/">Pantherbet</a>
+        <a href="/reviews/10bet/">10bet</a>
+        <a href="/reviews/hollywoodbets/">Hollywoodbets</a>
+      </div>
+      <div class="footer-col">
+        <h4>Guides</h4>
+        <a href="/guides/">All Guides</a>
+        <a href="/#compare">Compare casinos</a>
+        <a href="/payment-methods/">Payment methods</a>
+        <a href="/bonuses/">Bonuses</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="/about/">About Us</a>
+        <a href="/how-we-rate-casinos/">How We Rate Casinos</a>
+        <a href="/editorial-guidelines/">Editorial Guidelines</a>
+        <a href="/contact/">Contact Us</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/terms-of-use/">Terms of Use</a>
+        <a href="/advertising-disclosure/">Advertising Disclosure</a>
+        <a href="/responsible-gambling/">Responsible Gambling</a>
+      </div>
+    </div>
+    <p class="disclosure">
+      Advertising disclosure: MzansiSpins is an independent affiliate site. We may earn a commission when you sign up through links on this page, at no extra cost to you. Read our full <a href="/advertising-disclosure/">advertising disclosure</a> and <a href="/how-we-rate-casinos/">rating methodology</a>. Bonus terms, minimum deposits and wagering requirements are set by each operator and can change; always confirm current terms on the operator's site before depositing. MzansiSpins does not accept players under the age of 18.
+    </p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How Live Dealer Streaming Actually Works",
+  "description": "How live dealer casino streaming actually works: studio setup, optical and RFID card recognition, latency handling, and how the video feed connects to your bet in real time.",
+  "author": { "@type": "Organization", "name": "MzansiSpins" },
+  "publisher": { "@type": "Organization", "name": "MzansiSpins" },
+  "datePublished": "2026-07-10",
+  "dateModified": "2026-07-10"
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How does a live dealer casino verify a card without human error?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Through a combination of optical camera recognition, which reads each card's printed value and suit, and RFID chips embedded in the cards themselves, which a table-mounted reader detects independently." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does video lag affect whether my bet is settled fairly?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Your bet settles against data from the table's game control unit, which registers the physical result independently of the video feed." }
+    },
+    {
+      "@type": "Question",
+      "name": "Where are live dealer games actually filmed?",
+      "acceptedAnswer": { "@type": "Answer", "text": "In dedicated broadcast studios built and operated by specialist live-casino game providers, not on a standard casino floor." }
+    },
+    {
+      "@type": "Question",
+      "name": "How much latency is typical on a live casino stream?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Modern live dealer platforms typically achieve well under a second of latency between the physical event at the table and video delivery to your device." }
+    },
+    {
+      "@type": "Question",
+      "name": "Do live roulette wheels use sensors to detect the result?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Live roulette wheels are fitted with sensors that detect exactly which pocket the ball settles in, feeding that result directly into the game software." }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do some tables offer multiple camera angles?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Multiple angles are a production choice designed to make the broadcast more engaging. They have no effect on how results are generated or verified." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does live dealer streaming use more mobile data than RNG games?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes, noticeably more, since it involves continuous video streaming rather than short animation clips." }
+    },
+    {
+      "@type": "Question",
+      "name": "Is a live dealer game fairer than an RNG game?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Not inherently — both can be fair when run by a properly licensed provider, relying on different but equally verifiable fairness mechanisms." }
+    }
+  ]
+}
+</script>
+
+<script src="/assets/js/main.js"></script>
+</body>
+</html>

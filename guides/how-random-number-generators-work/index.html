@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How Random Number Generators Work in Online Casinos | MzansiSpins</title>
+<meta name="description" content="How RNG and PRNG technology powers online casino games, how seed values work, and how independent testing labs certify fairness for South African players.">
+<link rel="canonical" href="https://mzansispins.com/guides/how-random-number-generators-work/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How Random Number Generators Work in Online Casinos">
+<meta property="og:description" content="A technical but accessible explainer on RNG, PRNG seeding, and independent fairness certification for casino games.">
+<meta property="og:locale" content="en_ZA">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="site-nav__inner">
+    <a href="/" class="logo"><span class="logo__mark"></span>Mzansi<span class="dim">Spins</span></a>
+    <ul class="nav-links">
+      <li><a href="/#compare">Compare Casinos</a></li>
+      <li class="nav-dropdown">
+        <div class="nav-dropdown__row">
+          <a href="/casinos/">Casinos</a>
+          <button class="nav-dropdown__caret" type="button" aria-expanded="false" aria-label="Toggle casinos menu">▾</button>
+        </div>
+        <div class="nav-dropdown__panel nav-dropdown__panel--compact">
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Rankings</p>
+            <a href="/casinos/best-online-casinos-south-africa/">Best Online Casinos</a>
+            <a href="/casinos/new-online-casinos-south-africa/">New Online Casinos</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Trust &amp; Safety</p>
+            <a href="/casinos/legit-online-casinos-south-africa/">Legit Casinos</a>
+            <a href="/casinos/real-money-casinos-south-africa/">Real Money Casinos</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Games &amp; Apps</p>
+            <a href="/casinos/mobile-casino-apps-south-africa/">Mobile Casino Apps</a>
+            <a href="/casinos/aviator-game-south-africa/">Aviator Game</a>
+            <a href="/casinos/slots-online-south-africa/">Online Slots</a>
+            <a href="/casinos/live-dealer-casinos-south-africa/">Live Dealer Casinos</a>
+          </div>
+          <div class="nav-dropdown__col--all">
+            <a href="/casinos/" class="nav-dropdown__all">View all casino guides →</a>
+          </div>
+        </div>
+      </li>
+      <li class="nav-dropdown">
+        <div class="nav-dropdown__row">
+          <a href="/payment-methods/">Payment Methods</a>
+          <button class="nav-dropdown__caret" type="button" aria-expanded="false" aria-label="Toggle payment methods menu">▾</button>
+        </div>
+        <div class="nav-dropdown__panel">
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Instant EFT</p>
+            <a href="/payment-methods/ozow/">Ozow</a>
+            <a href="/payment-methods/payfast/">Payfast</a>
+            <a href="/payment-methods/eftsecure/">EFTsecure</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Vouchers &amp; Cash</p>
+            <a href="/payment-methods/1voucher/">1Voucher</a>
+            <a href="/payment-methods/ott-voucher/">OTT Voucher</a>
+            <a href="/payment-methods/bluvoucher/">BluVoucher</a>
+            <a href="/payment-methods/easypay/">EasyPay</a>
+            <a href="/payment-methods/kazang/">Kazang</a>
+            <a href="/payment-methods/atm-cash-deposit/">ATM Cash Deposit</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">E-Wallets &amp; Apps</p>
+            <a href="/payment-methods/capitec-pay/">Capitec Pay</a>
+            <a href="/payment-methods/zapper-snapscan/">Zapper &amp; SnapScan</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Crypto</p>
+            <a href="/payment-methods/crypto/">Bitcoin, USDT &amp; ETH</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Cards</p>
+            <a href="/payment-methods/visa-mastercard/">Visa &amp; Mastercard</a>
+          </div>
+          <div class="nav-dropdown__col--all">
+            <a href="/payment-methods/" class="nav-dropdown__all">View all payment guides →</a>
+          </div>
+        </div>
+      </li>
+      <li class="nav-dropdown">
+        <div class="nav-dropdown__row">
+          <a href="/bonuses/">Bonuses</a>
+          <button class="nav-dropdown__caret" type="button" aria-expanded="false" aria-label="Toggle bonuses menu">▾</button>
+        </div>
+        <div class="nav-dropdown__panel nav-dropdown__panel--compact">
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Deposit Bonuses</p>
+            <a href="/bonuses/welcome-bonuses/">Welcome Bonuses</a>
+            <a href="/bonuses/deposit-match-bonuses/">Deposit Match</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">No Deposit</p>
+            <a href="/bonuses/no-deposit-bonuses/">No Deposit Bonuses</a>
+            <a href="/bonuses/free-spins/">Free Spins</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Ongoing</p>
+            <a href="/bonuses/cashback-bonuses/">Cashback</a>
+            <a href="/bonuses/vip-loyalty-programs/">VIP &amp; Loyalty</a>
+          </div>
+          <div class="nav-dropdown__col--all">
+            <a href="/bonuses/" class="nav-dropdown__all">View all bonus guides →</a>
+          </div>
+        </div>
+      </li>
+      <li><a href="/guides/">Guides</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </div>
+</nav>
+
+<header class="rhero">
+  <div class="wrap">
+    <p class="eyebrow">Guide · Updated July 2026</p>
+    <h1>How Random Number Generators Actually Work</h1>
+    <p class="rhero__meta">Every spin, card shuffle and dice roll on a licensed online casino is decided by a random number generator — a piece of software with a specific, testable design that determines outcomes fairly. Here's how RNGs actually generate randomness, what a "seed" is, and how independent labs verify it all works as claimed.</p>
+    <div class="rhero__stats">
+      <div class="stat"><div class="stat__label">Core technology</div><div class="stat__val">PRNG algorithm</div></div>
+      <div class="stat"><div class="stat__label">Outcome decided</div><div class="stat__val">Before symbols animate</div></div>
+      <div class="stat"><div class="stat__label">Verified by</div><div class="stat__val">Independent test labs</div></div>
+    </div>
+  </div>
+</header>
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <h2>What an RNG actually is</h2>
+    <p>A random number generator, or RNG, is the piece of software inside every digital slot, virtual roulette wheel, virtual card shuffle and crash-style game that decides the outcome of each round. When you press spin on a slot, the RNG has already determined the result before the reels even begin animating — everything you see afterward, the spinning symbols, the cascading wins, the bonus round trigger, is a visual presentation of a result the software calculated in a fraction of a second. Understanding this upfront removes a lot of confusion about how these games work, because it explains why timing your click, "feeling" a machine is about to pay, or watching for patterns in the animation has no bearing on the actual outcome — the outcome was already fixed before any of that visual sequence played out.</p>
+    <p>This matters for every RNG-based game on a licensed casino platform, not just slots. Virtual roulette, virtual blackjack, video poker, keno and crash-style games like Aviator all rely on the same underlying principle: a piece of certified software generates the outcome, and the game's visual and audio presentation is simply a way of communicating that outcome to the player in an engaging format. Live dealer games are the one major exception, since those use a real dealer, real cards and a real wheel filmed and streamed to players rather than software-generated outcomes — see our <a href="/guides/how-live-dealer-streaming-works/">live dealer streaming guide</a> for how that different format is verified instead.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">The technical core</p>
+      <h2>True random vs pseudo-random: what casinos actually use</h2>
+    </div>
+    <div class="prose">
+      <p>There are technically two categories of random number generation: true random number generators (TRNGs), which derive randomness from an unpredictable physical process like atmospheric noise or radioactive decay, and pseudo-random number generators (PRNGs), which use a mathematical algorithm to produce a sequence of numbers that behaves statistically like randomness without relying on a physical source. The overwhelming majority of online casino games run on PRNGs, not because they're a lesser substitute, but because a well-designed cryptographic PRNG is both provably fair when tested and vastly more practical to run continuously across millions of game rounds than a hardware-based true random source would be.</p>
+      <p>A casino-grade PRNG is a specific, rigorous category of algorithm — not the same simple pseudo-random function you'd find generating random numbers in a basic programming exercise. These are cryptographically secure PRNGs, engineered specifically so that even if you knew a long sequence of previous outputs, you couldn't feasibly predict the next one. That property, called unpredictability, is the actual technical bar that separates a casino-suitable RNG from an ordinary one, and it's exactly what independent testing labs check for when they certify a game.</p>
+      <p>The algorithm itself continuously generates numbers — often thousands per second, even when no one is actively playing — so that the specific number used to determine your spin's outcome is effectively picked at an unpredictable, arbitrary moment relative to when you clicked "spin." This constant background generation is part of why trying to time a click for a "better" outcome is meaningless: the number your click happens to land on is already the product of a process running far faster than human reaction time could ever influence.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Where randomness begins</p>
+      <h2>Seed values: the starting point of every sequence</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="step__num">1</span><div><h4>A seed initialises the algorithm</h4><p>Every PRNG needs a starting input, called a seed, to begin generating its sequence of numbers. Without a seed, the same algorithm would produce the exact same sequence every single time it ran, which would obviously defeat the entire purpose.</p></div></div>
+      <div class="step"><span class="step__num">2</span><div><h4>Seeds draw from genuinely unpredictable sources</h4><p>Casino-grade PRNGs typically derive their seed from a combination of unpredictable real-world inputs — things like precise system timing at the nanosecond level, hardware-level entropy, or dedicated entropy-generating hardware — specifically so the starting point itself can't be guessed or reproduced.</p></div></div>
+      <div class="step"><span class="step__num">3</span><div><h4>The algorithm transforms the seed into a sequence</h4><p>From that seed, the PRNG's mathematical function generates a long, statistically random-looking sequence of numbers. Each number in a slot's outcome table maps to a specific symbol combination, so the generated number effectively selects which combination appears.</p></div></div>
+      <div class="step"><span class="step__num">4</span><div><h4>Seeds are refreshed continuously</h4><p>Rather than seeding once and running forever, well-designed casino RNG systems re-seed or refresh their entropy source on an ongoing basis, further reducing any theoretical risk of the sequence ever becoming predictable over long stretches of play.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="pc-grid">
+      <div class="pc-box pc-box--pro">
+        <h3>What RNGs guarantee</h3>
+        <ul>
+          <li>Every spin or round is statistically independent of every other</li>
+          <li>Outcomes can't be predicted from previous results, no matter how many you observe</li>
+          <li>The game's long-run RTP converges toward its published percentage over enough rounds</li>
+          <li>Certified RNGs are tested and audited by labs independent of the game developer</li>
+        </ul>
+      </div>
+      <div class="pc-box pc-box--con">
+        <h3>What RNGs don't do</h3>
+        <ul>
+          <li>They don't guarantee any individual short session matches the published RTP</li>
+          <li>They don't "owe" you a win after a losing streak</li>
+          <li>They don't adjust based on your bet size, session length, or account history</li>
+          <li>They don't produce a detectable pattern, even with careful observation over time</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <h2>Independent testing and certification</h2>
+    <p>A game developer claiming their RNG is fair isn't enough on its own — the entire online casino industry relies on independent testing laboratories to verify that claim before a game is ever allowed on a licensed platform. These labs specialise specifically in gaming software auditing, running each RNG through extensive statistical testing to confirm the output is genuinely unpredictable and free from bias, and separately verifying that the game's actual long-run payout behaviour matches its published RTP percentage. A game only receives certification once it passes this independent review, and licensed casinos are contractually and regulatorily required to use only certified game builds — a developer can't quietly swap in an uncertified or altered version after the fact without breaching both the testing lab's certification and their casino platform agreements.</p>
+    <p>This independent testing model is a core part of what separates a licensed, regulated online casino from an unlicensed one. Because the testing lab has no commercial stake in whether a specific game performs well for the casino or the player, its certification carries genuine weight — it's an assessment from a party with no incentive to favour either side. Our <a href="/guides/how-to-verify-a-casino-license/">how to verify a casino license guide</a> covers how to check that an operator you're considering is actually licensed and therefore subject to this kind of independent oversight, and our <a href="/guides/curacao-license-explained/">Curaçao license explained guide</a> and <a href="/guides/gambling-board-vs-provincial-licensing/">gambling board vs provincial licensing guide</a> cover the specific regulatory frameworks relevant to South African players.</p>
+    <p>It's also worth understanding that RNG certification is game-specific and ongoing, not a one-time stamp of approval. Game developers like Pragmatic Play — whose titles including Gates of Olympus, Sweet Bonanza and Big Bass Bonanza are confirmed available at Pantherbet — submit each individual game for testing, and reputable providers maintain ongoing compliance with testing labs as part of standard industry practice, rather than treating certification as a formality to get past once. This is a meaningfully different level of scrutiny than an unlicensed or offshore platform running unaudited software, where no independent party has ever verified the outcomes are what they claim to be.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="pro-tip">
+      <p class="pro-tip__label">Mzansi Pro-Tip</p>
+      <p>You can't verify an individual RNG algorithm yourself, and you don't need to — what you can and should verify is whether the casino you're playing at operates under a legitimate license that requires independently tested software in the first place. Look for a visible license number, a named regulator, and ideally a "provably fair" or testing lab certification mentioned on the casino's site or in a specific game's info panel. If none of that information is available or verifiable, that's a much bigger red flag than anything about how any single spin plays out.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <h2>Common misunderstandings about RNGs</h2>
+    <p>A few misconceptions about RNGs come up constantly among players, and they're worth addressing directly because they shape betting decisions in ways that don't actually help. The first is the belief that a slot can be "hot" or "cold" — running above or below its normal payout rate in a way that predicts what comes next. RNGs have no memory of previous outcomes, so a machine that's paid out a lot recently is neither more nor less likely to pay out on the next spin than one that hasn't. Our <a href="/guides/hot-and-cold-slots-explained/">hot and cold slots guide</a> covers this specific myth, known as the gambler's fallacy, in detail.</p>
+    <p>The second common misunderstanding is that RTP is something you should expect to see reflected in a single session. RTP is a long-run statistical average calculated across millions of simulated rounds, not a promise about any specific hour of play — our <a href="/guides/understanding-rtp-over-time-myths-vs-facts/">RTP myths vs facts guide</a> and <a href="/guides/what-is-rtp-in-slots/">RTP explainer</a> both cover why short-session results can vary dramatically from the published percentage even on a perfectly fair, correctly functioning RNG.</p>
+    <p>A third misconception is that casinos can manually adjust an RNG's behaviour for a specific player, account, or moment in time — for instance, tightening payouts for players who've been winning, or loosening them to encourage a lapsed player back. On a licensed, independently tested platform, this isn't how the system is built or permitted to function; the certified RNG build is fixed and applies identically to every player. This is precisely the kind of manipulation that independent testing labs and license regulators exist to prevent, and it's a core part of why choosing a licensed operator — rather than an unregulated offshore site — actually matters in practice, not just on paper.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <h2>Why this matters for how you play</h2>
+    <p>Understanding RNG mechanics doesn't give you a strategy to beat the system — nothing does, on a properly certified RNG, and that's by design. What it does give you is a more accurate mental model for how to think about individual sessions versus long-run outcomes, which directly informs sensible bankroll decisions. Since outcomes are independent and unpredictable, the only variables genuinely within your control are how much you stake per round, how long you play, and which games' volatility and RTP profiles suit your goals — not any kind of pattern-reading or timing strategy.</p>
+    <p>This is also exactly why licensing and independent testing matter more than almost anything else when choosing where to play. Our <a href="/guides/how-to-choose-a-safe-online-casino-south-africa/">how to choose a safe online casino guide</a> and <a href="/casinos/legit-online-casinos-south-africa/">legit online casinos page</a> both cover the practical checklist for confirming a platform's games are running on genuinely certified, independently tested RNG software before you ever deposit a cent.</p>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Common questions</p>
+      <h2>Frequently asked questions</h2>
+    </div>
+    <div class="faq">
+      <details class="faq-item">
+        <summary class="faq-item__q">Is online casino RNG actually random?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">Casino-grade RNGs use cryptographically secure pseudo-random number generation, which produces statistically random, unpredictable outcomes even though it's algorithm-based rather than derived from a physical random process.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">What is a seed value in an RNG?</summary>
+        <p class="faq-item__a">A seed is the starting input that initialises a PRNG's algorithm. Casino-grade systems draw seeds from unpredictable sources like precise system timing or hardware entropy, and refresh them continuously.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Can a casino manipulate the RNG for a specific player?</summary>
+        <p class="faq-item__a">On a licensed platform using independently certified game software, no — the certified RNG build applies identically to every player, and altering it would breach both testing lab certification and licensing requirements.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Who verifies that an RNG is fair?</summary>
+        <p class="faq-item__a">Independent testing laboratories that specialise in gaming software auditing verify RNG fairness and RTP accuracy before a game is certified for use on licensed casino platforms.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Does the outcome get decided before or during the spin animation?</summary>
+        <p class="faq-item__a">Before. The RNG determines the result the moment you click spin, and the reel animation is simply a visual presentation of that already-determined outcome.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Do live dealer games use an RNG?</summary>
+        <p class="faq-item__a">No — live dealer games use a real dealer, real cards and a real wheel filmed and streamed to players, so outcomes come from physical randomness rather than software-generated RNG results.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Can I predict future spins by watching past results?</summary>
+        <p class="faq-item__a">No. Each round is statistically independent, meaning previous outcomes have no influence on future ones, regardless of how many results you observe.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Why do casinos use pseudo-random rather than true random generators?</summary>
+        <p class="faq-item__a">Cryptographically secure PRNGs are both provably fair under testing and far more practical to run continuously across millions of rounds than a hardware-based true random source.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="rg-box">
+      <strong>18+</strong>
+      <span>Gambling can be addictive. Play responsibly and only with money you can afford to lose. Free, confidential support is available from the <strong>National Responsible Gambling Programme</strong> — call <a href="tel:0800006008">0800 006 008</a>, 24/7. Read our full <a href="/responsible-gambling/">responsible gambling guide</a>.</span>
+    </div>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>MzansiSpins</h4>
+        <p class="text-muted small" style="max-width:32ch;">Independent casino comparisons and player education for South Africa.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Reviews</h4>
+        <a href="/reviews/pantherbet/">Pantherbet</a>
+        <a href="/reviews/10bet/">10bet</a>
+        <a href="/reviews/hollywoodbets/">Hollywoodbets</a>
+      </div>
+      <div class="footer-col">
+        <h4>Guides</h4>
+        <a href="/guides/">All Guides</a>
+        <a href="/#compare">Compare casinos</a>
+        <a href="/payment-methods/">Payment methods</a>
+        <a href="/bonuses/">Bonuses</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="/about/">About Us</a>
+        <a href="/how-we-rate-casinos/">How We Rate Casinos</a>
+        <a href="/editorial-guidelines/">Editorial Guidelines</a>
+        <a href="/contact/">Contact Us</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/terms-of-use/">Terms of Use</a>
+        <a href="/advertising-disclosure/">Advertising Disclosure</a>
+        <a href="/responsible-gambling/">Responsible Gambling</a>
+      </div>
+    </div>
+    <p class="disclosure">
+      Advertising disclosure: MzansiSpins is an independent affiliate site. We may earn a commission when you sign up through links on this page, at no extra cost to you. Read our full <a href="/advertising-disclosure/">advertising disclosure</a> and <a href="/how-we-rate-casinos/">rating methodology</a>. Bonus terms, minimum deposits and wagering requirements are set by each operator and can change; always confirm current terms on the operator's site before depositing. MzansiSpins does not accept players under the age of 18.
+    </p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How Random Number Generators Actually Work",
+  "description": "How RNG and PRNG technology powers online casino games, how seed values work, and how independent testing labs certify fairness for South African players.",
+  "author": { "@type": "Organization", "name": "MzansiSpins" },
+  "publisher": { "@type": "Organization", "name": "MzansiSpins" },
+  "datePublished": "2026-07-10",
+  "dateModified": "2026-07-10"
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is online casino RNG actually random?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Casino-grade RNGs use cryptographically secure pseudo-random number generation, which produces statistically random, unpredictable outcomes even though it's algorithm-based rather than derived from a physical random process." }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a seed value in an RNG?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A seed is the starting input that initialises a PRNG's algorithm. Casino-grade systems draw seeds from unpredictable sources like precise system timing or hardware entropy, and refresh them continuously." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a casino manipulate the RNG for a specific player?",
+      "acceptedAnswer": { "@type": "Answer", "text": "On a licensed platform using independently certified game software, no — the certified RNG build applies identically to every player." }
+    },
+    {
+      "@type": "Question",
+      "name": "Who verifies that an RNG is fair?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Independent testing laboratories that specialise in gaming software auditing verify RNG fairness and RTP accuracy before a game is certified for use on licensed casino platforms." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the outcome get decided before or during the spin animation?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Before. The RNG determines the result the moment you click spin, and the reel animation is simply a visual presentation of that already-determined outcome." }
+    },
+    {
+      "@type": "Question",
+      "name": "Do live dealer games use an RNG?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No — live dealer games use a real dealer, real cards and a real wheel filmed and streamed to players, so outcomes come from physical randomness rather than software-generated RNG results." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I predict future spins by watching past results?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Each round is statistically independent, meaning previous outcomes have no influence on future ones." }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do casinos use pseudo-random rather than true random generators?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Cryptographically secure PRNGs are both provably fair under testing and far more practical to run continuously across millions of rounds than a hardware-based true random source." }
+    }
+  ]
+}
+</script>
+
+<script src="/assets/js/main.js"></script>
+</body>
+</html>

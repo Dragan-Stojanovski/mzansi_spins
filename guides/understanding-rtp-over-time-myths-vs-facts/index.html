@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RTP Over Time: Myths vs Facts for SA Players | MzansiSpins</title>
+<meta name="description" content="Does a slot 'owe' you a win after a cold streak? We debunk RTP myths using the law of large numbers and explain why short sessions can vary wildly from long-run RTP.">
+<link rel="canonical" href="https://mzansispins.com/guides/understanding-rtp-over-time-myths-vs-facts/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="RTP Over Time: Myths vs Facts">
+<meta property="og:description" content="Why RTP is a long-run average, not a short-session guarantee, explained with the law of large numbers.">
+<meta property="og:locale" content="en_ZA">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="site-nav__inner">
+    <a href="/" class="logo"><span class="logo__mark"></span>Mzansi<span class="dim">Spins</span></a>
+    <ul class="nav-links">
+      <li><a href="/#compare">Compare Casinos</a></li>
+      <li class="nav-dropdown">
+        <div class="nav-dropdown__row">
+          <a href="/casinos/">Casinos</a>
+          <button class="nav-dropdown__caret" type="button" aria-expanded="false" aria-label="Toggle casinos menu">▾</button>
+        </div>
+        <div class="nav-dropdown__panel nav-dropdown__panel--compact">
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Rankings</p>
+            <a href="/casinos/best-online-casinos-south-africa/">Best Online Casinos</a>
+            <a href="/casinos/new-online-casinos-south-africa/">New Online Casinos</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Trust &amp; Safety</p>
+            <a href="/casinos/legit-online-casinos-south-africa/">Legit Casinos</a>
+            <a href="/casinos/real-money-casinos-south-africa/">Real Money Casinos</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Games &amp; Apps</p>
+            <a href="/casinos/mobile-casino-apps-south-africa/">Mobile Casino Apps</a>
+            <a href="/casinos/aviator-game-south-africa/">Aviator Game</a>
+            <a href="/casinos/slots-online-south-africa/">Online Slots</a>
+            <a href="/casinos/live-dealer-casinos-south-africa/">Live Dealer Casinos</a>
+          </div>
+          <div class="nav-dropdown__col--all">
+            <a href="/casinos/" class="nav-dropdown__all">View all casino guides →</a>
+          </div>
+        </div>
+      </li>
+      <li class="nav-dropdown">
+        <div class="nav-dropdown__row">
+          <a href="/payment-methods/">Payment Methods</a>
+          <button class="nav-dropdown__caret" type="button" aria-expanded="false" aria-label="Toggle payment methods menu">▾</button>
+        </div>
+        <div class="nav-dropdown__panel">
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Instant EFT</p>
+            <a href="/payment-methods/ozow/">Ozow</a>
+            <a href="/payment-methods/payfast/">Payfast</a>
+            <a href="/payment-methods/eftsecure/">EFTsecure</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Vouchers &amp; Cash</p>
+            <a href="/payment-methods/1voucher/">1Voucher</a>
+            <a href="/payment-methods/ott-voucher/">OTT Voucher</a>
+            <a href="/payment-methods/bluvoucher/">BluVoucher</a>
+            <a href="/payment-methods/easypay/">EasyPay</a>
+            <a href="/payment-methods/kazang/">Kazang</a>
+            <a href="/payment-methods/atm-cash-deposit/">ATM Cash Deposit</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">E-Wallets &amp; Apps</p>
+            <a href="/payment-methods/capitec-pay/">Capitec Pay</a>
+            <a href="/payment-methods/zapper-snapscan/">Zapper &amp; SnapScan</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Crypto</p>
+            <a href="/payment-methods/crypto/">Bitcoin, USDT &amp; ETH</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Cards</p>
+            <a href="/payment-methods/visa-mastercard/">Visa &amp; Mastercard</a>
+          </div>
+          <div class="nav-dropdown__col--all">
+            <a href="/payment-methods/" class="nav-dropdown__all">View all payment guides →</a>
+          </div>
+        </div>
+      </li>
+      <li class="nav-dropdown">
+        <div class="nav-dropdown__row">
+          <a href="/bonuses/">Bonuses</a>
+          <button class="nav-dropdown__caret" type="button" aria-expanded="false" aria-label="Toggle bonuses menu">▾</button>
+        </div>
+        <div class="nav-dropdown__panel nav-dropdown__panel--compact">
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Deposit Bonuses</p>
+            <a href="/bonuses/welcome-bonuses/">Welcome Bonuses</a>
+            <a href="/bonuses/deposit-match-bonuses/">Deposit Match</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">No Deposit</p>
+            <a href="/bonuses/no-deposit-bonuses/">No Deposit Bonuses</a>
+            <a href="/bonuses/free-spins/">Free Spins</a>
+          </div>
+          <div class="nav-dropdown__col">
+            <p class="nav-dropdown__label">Ongoing</p>
+            <a href="/bonuses/cashback-bonuses/">Cashback</a>
+            <a href="/bonuses/vip-loyalty-programs/">VIP &amp; Loyalty</a>
+          </div>
+          <div class="nav-dropdown__col--all">
+            <a href="/bonuses/" class="nav-dropdown__all">View all bonus guides →</a>
+          </div>
+        </div>
+      </li>
+      <li><a href="/guides/">Guides</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </div>
+</nav>
+
+<header class="rhero">
+  <div class="wrap">
+    <p class="eyebrow">Guide · Updated July 2026</p>
+    <h1>RTP Over Time: Myths vs Facts Explained</h1>
+    <p class="rhero__meta">RTP is one of the most quoted, and most misunderstood, numbers in online gambling. It's a genuine long-run statistical average — but it says almost nothing about what happens in a single session. Here's the myth-busting explanation South African players actually need.</p>
+    <div class="rhero__stats">
+      <div class="stat"><div class="stat__label">RTP measured over</div><div class="stat__val">Millions of rounds</div></div>
+      <div class="stat"><div class="stat__label">Short-session variance</div><div class="stat__val">Can be extreme</div></div>
+      <div class="stat"><div class="stat__label">Statistical basis</div><div class="stat__val">Law of large numbers</div></div>
+    </div>
+  </div>
+</header>
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <h2>What RTP actually promises — and what it doesn't</h2>
+    <p>Return to Player, or RTP, is a percentage published for every licensed slot that represents the theoretical amount returned to players over an enormous number of rounds — typically calculated across millions or tens of millions of simulated spins during the game's certification process. A slot with a 96% RTP is designed, mathematically, to return R96 for every R100 wagered across that entire massive sample. That number is real, it's independently tested, and it genuinely describes the game's underlying mathematics — our <a href="/guides/what-is-rtp-in-slots/">RTP explainer</a> covers exactly how it's calculated and certified.</p>
+    <p>What RTP does not promise, and was never designed to promise, is anything about a specific session, a specific day, or even a specific week of play. A 96% RTP slot can easily return 40% over one hundred spins, or 250% over another hundred spins, and both outcomes are completely consistent with a properly functioning, correctly rated RNG. The percentage is a long-run average, and averages by definition smooth out enormous short-term variation — they don't eliminate it. This single distinction is the source of almost every RTP-related myth players run into, and it's worth understanding properly rather than taking on faith.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">The statistics behind it</p>
+      <h2>The law of large numbers, in plain terms</h2>
+    </div>
+    <div class="prose">
+      <p>The law of large numbers is a foundational statistical principle: as the number of trials in a random process increases, the average of the results gets closer and closer to the expected theoretical value. It's the same principle behind a fair coin flip — flip a coin ten times and you might land seven heads and three tails, nowhere near the theoretical 50/50 split. Flip it ten million times and the ratio will sit extremely close to 50/50, because the sheer volume of trials smooths out the short-run noise. A slot's RTP works on exactly the same logic, just with a more complex set of possible outcomes and payout sizes instead of a simple heads-or-tails result.</p>
+      <p>The critical thing to internalise is how many trials "large numbers" actually requires before it kicks in meaningfully. Ten spins isn't a large number in this context. A hundred spins isn't either. Even several thousand spins on a high-volatility slot can still show meaningful deviation from the published RTP, because high-volatility games are specifically designed to concentrate their payout in fewer, larger wins rather than many small ones — see our <a href="/guides/what-is-slot-volatility/">slot volatility guide</a> for how volatility and RTP interact. The certification testing that establishes a game's RTP runs across a sample size — millions of simulated rounds — that no individual human player will ever come close to playing through in a single sitting, a single week, or often even a lifetime of casual play.</p>
+      <p>This is precisely why two players can sit down at the exact same slot, with the exact same certified 96% RTP, and walk away with wildly different results after an hour of play — one might be up 30%, the other down 60%, and both outcomes are entirely ordinary, expected variance around a long-run average that neither player's individual session came anywhere close to fully expressing.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Busting the big one</p>
+      <h2>Myth: a slot becomes "due" for a win</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="step__num">1</span><div><h4>The myth</h4><p>A common belief holds that after a cold streak — many spins without a significant win — a slot becomes statistically more likely to pay out soon, as if it needs to "catch up" to its advertised RTP.</p></div></div>
+      <div class="step"><span class="step__num">2</span><div><h4>Why it's false</h4><p>Every spin on a certified RNG slot is generated independently, with no memory of previous outcomes. The RNG doesn't track how far a session has deviated from the theoretical RTP and doesn't adjust future probabilities to compensate. Each spin's odds are identical to the last, regardless of what happened before.</p></div></div>
+      <div class="step"><span class="step__num">3</span><div><h4>Where the confusion comes from</h4><p>This misconception, formally called the gambler's fallacy, comes from applying intuition about small, finite sets — like a deck of cards where drawn cards actually change future odds — to a process that has no such finite constraint. A slot's RNG isn't drawing from a fixed pool; it's generating a fresh, independent outcome every time. Our <a href="/guides/hot-and-cold-slots-explained/">hot and cold slots guide</a> covers this specific fallacy in more depth.</p></div></div>
+      <div class="step"><span class="step__num">4</span><div><h4>What's actually true instead</h4><p>Over a very large number of spins, actual results will trend toward the published RTP — but that's a description of the aggregate, not a mechanism working session-by-session to correct for a specific player's recent losses. The math converges at the population level, not the individual level.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="pc-grid">
+      <div class="pc-box pc-box--pro">
+        <h3>What's actually true</h3>
+        <ul>
+          <li>RTP is a genuine, independently tested long-run statistical average</li>
+          <li>Every spin is generated independently with identical underlying odds</li>
+          <li>Over enormous sample sizes, results do converge toward published RTP</li>
+          <li>Volatility, not RTP alone, determines how bumpy a specific session feels</li>
+        </ul>
+      </div>
+      <div class="pc-box pc-box--con">
+        <h3>Common myths, debunked</h3>
+        <ul>
+          <li>"A slot is due for a win after a cold streak" — false, RNGs have no memory</li>
+          <li>"RTP means I'll get 96% back every session" — false, it's a long-run figure only</li>
+          <li>"A machine can be programmed to pay differently by time of day" — false on certified RNG platforms</li>
+          <li>"Betting bigger makes RTP kick in faster" — false, bet size doesn't change RTP convergence speed</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <h2>Why short sessions can look nothing like the published RTP</h2>
+    <p>Variance is the technical term for how much individual outcomes swing around the average, and it's directly tied to a slot's volatility rating. A low-volatility slot pays smaller wins more frequently, which means its short-session results tend to track closer to its published RTP relatively quickly — there's less room for a wild swing because payouts are spread more evenly. A high-volatility slot, by contrast, is built around infrequent but much larger wins, which means long stretches with no meaningful payout are a completely normal, expected part of that game's design, not a sign of anything unusual happening. Our <a href="/guides/high-volatility-slots-for-big-wins/">high-volatility slots guide</a> covers exactly this trade-off for players who want the bigger swings.</p>
+    <p>This is also why comparing RTP across games without factoring in volatility can be misleading. Two slots with an identical 96% RTP can feel completely different to play — one delivering steady, modest wins that keep a session's bankroll relatively stable, the other delivering long droughts followed by an occasional large multiplier hit. Neither is "wrong" or performing worse than advertised; they're simply distributing the same long-run average across very different payout patterns. Gates of Olympus and Sweet Bonanza, both confirmed Pragmatic Play titles available at Pantherbet, are well-known examples of the higher-volatility end of this spectrum, built around exactly the kind of payout concentration described above.</p>
+    <p>Session length matters enormously here too. A ten-minute session captures a vanishingly small sample of a slot's total possible outcomes, so treating any short session as evidence about a game's true payout behaviour — good or bad — is statistically unsound. The only way to observe something close to a slot's actual RTP in practice is across an enormous volume of play that almost no individual player will ever personally rack up, which is exactly why certification testing relies on software-run simulations rather than human play data.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="pro-tip">
+      <p class="pro-tip__label">Mzansi Pro-Tip</p>
+      <p>Use RTP to compare games against each other, not to predict what a specific session will do. A 97% RTP slot is, all else equal, a mathematically better long-run bet than a 92% RTP slot — that comparison is valid and useful. What's not valid is expecting either number to describe your next hour of play with any precision. Set your session budget based on what you're comfortable losing entirely, not based on an RTP-driven expectation of roughly how much you'll get back — because on any given session, you genuinely might get back far less, or far more.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <h2>Other RTP myths worth clearing up</h2>
+    <p>Beyond the "due for a win" fallacy, a few other RTP-related myths circulate regularly among South African players and are worth addressing directly. One is the belief that online RTP is somehow lower than land-based slot RTP as a way for online casinos to profit more — our <a href="/guides/online-vs-land-based-slot-rtp/">online vs land-based slot RTP guide</a> covers this comparison in detail, but the short version is that online slots are generally competitive with, and often better than, land-based equivalents, partly due to lower overhead costs for the operator.</p>
+    <p>Another persistent myth is that RTP changes based on time of day, day of the week, or how much a specific player has deposited historically — the idea that a casino might "loosen" a machine during quiet hours or "tighten" it after a big win. On a licensed platform running independently certified RNG software, this isn't how the system is built to function; the certified RTP is fixed within the game's code and doesn't vary by external conditions. Our <a href="/guides/best-time-to-play-slots-myth-busting/">best time to play slots myth-busting guide</a> tackles this specific belief head-on with the same certification logic covered in this guide.</p>
+    <p>A third myth worth flagging is that betting larger amounts somehow makes a slot's RTP "kick in" faster or more reliably. Bet size affects how much money moves through each spin, but it doesn't change the statistical convergence rate toward the long-run average — that's purely a function of the number of spins played, not the size of each individual bet.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <h2>How to think about RTP practically as a player</h2>
+    <p>The most useful way to use RTP is as one input among several when choosing which games to play, not as a predictor of a specific session's outcome. Combine it with a volatility check — our <a href="/guides/how-to-read-slot-paytables/">paytable reading guide</a> shows you where to find both figures quickly — and set your bankroll expectations around the volatility profile rather than the RTP percentage alone. A low-volatility, high-RTP slot is a reasonable choice if you want a smoother, longer session on a limited budget; a high-volatility slot suits a player specifically chasing the possibility of a large multiplier hit and comfortable with longer dry spells along the way.</p>
+    <p>Above all, treat RTP as confirmation that a game is mathematically fair over the long run — not as a forecast for what today's session holds. Pairing that mindset with the budgeting habits covered in our <a href="/guides/bankroll-management-tips/">bankroll management guide</a> and <a href="/guides/how-to-set-a-gambling-budget/">gambling budget guide</a> keeps expectations realistic regardless of which way a specific session happens to swing.</p>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Common questions</p>
+      <h2>Frequently asked questions</h2>
+    </div>
+    <div class="faq">
+      <details class="faq-item">
+        <summary class="faq-item__q">Does RTP mean I'll get that percentage back every session?<span class="faq-item__icon"></span></summary>
+        <p class="faq-item__a">No. RTP is a long-run average calculated over millions of simulated rounds. A single session can vary dramatically above or below the published percentage and still be entirely consistent with a correctly functioning RNG.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Can a slot become "due" for a win after a losing streak?</summary>
+        <p class="faq-item__a">No. RNGs generate each spin independently with no memory of past outcomes. This belief, known as the gambler's fallacy, doesn't reflect how certified RNG software actually works.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">What is the law of large numbers?</summary>
+        <p class="faq-item__a">A statistical principle stating that as the number of trials increases, results converge toward the theoretical expected value. RTP relies on this principle, but convergence requires a far larger sample than any individual session provides.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">How many spins does it take for RTP to become accurate?</summary>
+        <p class="faq-item__a">RTP certification is based on millions of simulated rounds. Individual play sessions, even long ones, represent a tiny fraction of that sample and can show significant variance from the published figure.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Does volatility affect how closely a session tracks RTP?</summary>
+        <p class="faq-item__a">Yes. Low-volatility slots tend to track closer to published RTP over shorter periods, while high-volatility slots are designed around infrequent, larger payouts, producing bigger short-term swings.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Can casinos change a slot's RTP based on the time of day?</summary>
+        <p class="faq-item__a">No, not on a licensed platform. Certified RTP is fixed within the game's tested code and doesn't vary by external conditions like time of day or player history.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Does betting bigger amounts make RTP apply faster?</summary>
+        <p class="faq-item__a">No. Statistical convergence toward the long-run RTP depends on the number of spins played, not the size of each individual bet.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-item__q">Should I choose games based purely on RTP?</summary>
+        <p class="faq-item__a">RTP is a useful comparison tool, but volatility matters just as much for how a session actually feels. Combining both figures gives a more accurate picture than RTP alone.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="rg-box">
+      <strong>18+</strong>
+      <span>Gambling can be addictive. Play responsibly and only with money you can afford to lose. Free, confidential support is available from the <strong>National Responsible Gambling Programme</strong> — call <a href="tel:0800006008">0800 006 008</a>, 24/7. Read our full <a href="/responsible-gambling/">responsible gambling guide</a>.</span>
+    </div>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>MzansiSpins</h4>
+        <p class="text-muted small" style="max-width:32ch;">Independent casino comparisons and player education for South Africa.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Reviews</h4>
+        <a href="/reviews/pantherbet/">Pantherbet</a>
+        <a href="/reviews/10bet/">10bet</a>
+        <a href="/reviews/hollywoodbets/">Hollywoodbets</a>
+      </div>
+      <div class="footer-col">
+        <h4>Guides</h4>
+        <a href="/guides/">All Guides</a>
+        <a href="/#compare">Compare casinos</a>
+        <a href="/payment-methods/">Payment methods</a>
+        <a href="/bonuses/">Bonuses</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="/about/">About Us</a>
+        <a href="/how-we-rate-casinos/">How We Rate Casinos</a>
+        <a href="/editorial-guidelines/">Editorial Guidelines</a>
+        <a href="/contact/">Contact Us</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/terms-of-use/">Terms of Use</a>
+        <a href="/advertising-disclosure/">Advertising Disclosure</a>
+        <a href="/responsible-gambling/">Responsible Gambling</a>
+      </div>
+    </div>
+    <p class="disclosure">
+      Advertising disclosure: MzansiSpins is an independent affiliate site. We may earn a commission when you sign up through links on this page, at no extra cost to you. Read our full <a href="/advertising-disclosure/">advertising disclosure</a> and <a href="/how-we-rate-casinos/">rating methodology</a>. Bonus terms, minimum deposits and wagering requirements are set by each operator and can change; always confirm current terms on the operator's site before depositing. MzansiSpins does not accept players under the age of 18.
+    </p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "RTP Over Time: Myths vs Facts Explained",
+  "description": "Does a slot 'owe' you a win after a cold streak? We debunk RTP myths using the law of large numbers and explain why short sessions can vary wildly from long-run RTP.",
+  "author": { "@type": "Organization", "name": "MzansiSpins" },
+  "publisher": { "@type": "Organization", "name": "MzansiSpins" },
+  "datePublished": "2026-07-10",
+  "dateModified": "2026-07-10"
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does RTP mean I'll get that percentage back every session?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. RTP is a long-run average calculated over millions of simulated rounds. A single session can vary dramatically above or below the published percentage." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a slot become due for a win after a losing streak?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. RNGs generate each spin independently with no memory of past outcomes. This belief is known as the gambler's fallacy." }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the law of large numbers?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A statistical principle stating that as the number of trials increases, results converge toward the theoretical expected value. RTP relies on this, but requires a far larger sample than any individual session provides." }
+    },
+    {
+      "@type": "Question",
+      "name": "How many spins does it take for RTP to become accurate?",
+      "acceptedAnswer": { "@type": "Answer", "text": "RTP certification is based on millions of simulated rounds. Individual sessions, even long ones, represent a tiny fraction of that sample." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does volatility affect how closely a session tracks RTP?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Low-volatility slots track closer to published RTP over shorter periods, while high-volatility slots produce bigger short-term swings." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can casinos change a slot's RTP based on the time of day?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No, not on a licensed platform. Certified RTP is fixed within the game's tested code and doesn't vary by external conditions." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does betting bigger amounts make RTP apply faster?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Statistical convergence toward the long-run RTP depends on the number of spins played, not bet size." }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I choose games based purely on RTP?",
+      "acceptedAnswer": { "@type": "Answer", "text": "RTP is a useful comparison tool, but volatility matters just as much for how a session actually feels." }
+    }
+  ]
+}
+</script>
+
+<script src="/assets/js/main.js"></script>
+</body>
+</html>
