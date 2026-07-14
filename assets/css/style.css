@@ -475,6 +475,26 @@ h1,h2,h3,h4{
 }
 .wordmark__dot{ width:8px; height:8px; border-radius:50%; background:var(--lime); flex:none; }
 
+/* Casino logo badge — white plate so brand-colour PNG logos (some with
+   dark/transparent art) read cleanly against the dark theme. */
+.casino-logo{
+  display:inline-flex; align-items:center; justify-content:center;
+  background:#fff;
+  border-radius:var(--radius-sm);
+  padding:.35rem .55rem;
+  flex:none;
+  line-height:0;
+  box-shadow:0 1px 3px rgba(0,0,0,.35);
+}
+.casino-logo img{ display:block; height:26px; width:auto; max-width:74px; object-fit:contain; }
+
+.casino-logo--lg{ padding:.5rem .75rem; border-radius:var(--radius-md); }
+.casino-logo--lg img{ height:42px; max-width:118px; }
+
+@media (max-width:480px){
+  .casino-logo--lg img{ height:32px; max-width:96px; }
+}
+
 .casino-card__bonus{
   font-family:var(--font-mono);
   color:var(--amber);
